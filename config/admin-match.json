@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T23:45:05.581+06:30",
+  "generatedAt": "2026-11-30T23:45:14.222+06:30",
   "timezone": "Asia/Yangon",
   "matchCount": 6,
   "matches": [
@@ -81,7 +81,7 @@
       "fotmobMatchId": 5749765,
       "leagueId": 55,
       "leagueName": "Serie A",
-      "source": "cakhia",
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -121,7 +121,7 @@
             "Origin": "https://ck.domainkqt.cc"
           },
           "active": true,
-          "checkedAt": null
+          "checkedAt": "2026-11-30T17:00:29.321Z"
         },
         {
           "source": "xoilac",
@@ -140,7 +140,7 @@
             "Origin": "https://xl365.domainkqt.cc"
           },
           "active": true,
-          "checkedAt": null
+          "checkedAt": "2026-11-30T17:01:02.540Z"
         },
         {
           "source": "phut",
@@ -159,10 +159,14 @@
             "Origin": "https://91p.domainkqt.cc"
           },
           "active": true,
-          "checkedAt": null
+          "checkedAt": "2026-11-30T17:01:32.904Z"
         }
       ],
-      "streamAttempts": {},
+      "streamAttempts": {
+        "t30": true,
+        "t20": true,
+        "t15": true
+      },
       "matchUrl": "https://cakhiazbt.tv/truc-tiep/lecce-vs-atalanta-luc-0030-ngay-01-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
       "matchUrlAttempts": 1,
@@ -175,11 +179,70 @@
         "Origin": "https://91p.domainkqt.cc"
       },
       "streamStatus": "BLOCKED",
-      "attempts": 0,
-      "validationStatus": null,
-      "validationReason": null,
-      "lastAttemptAt": null,
-      "updatedAt": "2026-11-30T17:15:05.579Z",
+      "attempts": 1,
+      "validationStatus": "VALIDATING",
+      "validationReason": "NOT_FOUND",
+      "lastAttemptAt": "2026-11-30T17:11:53.416Z",
+      "streamSearch": {
+        "started": true,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {
+          "cakhia": {
+            "status": "SEARCHING",
+            "attempts": 1,
+            "postKickoffAttempts": 0,
+            "lastError": "HTTP_403",
+            "lastAttemptAt": "2026-11-30T17:00:55.328Z",
+            "updatedAt": "2026-11-30T17:15:14.185Z",
+            "slotsDone": {
+              "t30": true
+            },
+            "extractionMethod": "puppeteer",
+            "extractPassComplete": false
+          },
+          "xoilac": {
+            "status": "SEARCHING",
+            "attempts": 1,
+            "postKickoffAttempts": 0,
+            "lastError": "HTTP_403",
+            "lastAttemptAt": "2026-11-30T17:01:22.960Z",
+            "updatedAt": "2026-11-30T17:15:14.186Z",
+            "slotsDone": {
+              "t30": true
+            },
+            "extractionMethod": "puppeteer",
+            "extractPassComplete": false
+          },
+          "phut": {
+            "status": "SEARCHING",
+            "attempts": 1,
+            "postKickoffAttempts": 0,
+            "lastError": "HTTP_403",
+            "lastAttemptAt": "2026-11-30T17:10:45.756Z",
+            "updatedAt": "2026-11-30T17:15:14.186Z",
+            "slotsDone": {
+              "t30": true
+            },
+            "extractionMethod": "puppeteer",
+            "extractPassComplete": false
+          },
+          "socolive": {
+            "status": "SEARCHING",
+            "attempts": 1,
+            "postKickoffAttempts": 0,
+            "lastError": "NOT_FOUND",
+            "lastAttemptAt": "2026-11-30T17:11:53.416Z",
+            "updatedAt": "2026-11-30T17:15:14.187Z",
+            "slotsDone": {
+              "t30": true
+            },
+            "extractionMethod": null,
+            "extractPassComplete": false
+          }
+        }
+      },
       "matchUrlSearch": {
         "slotsDone": {
           "t90": true
@@ -230,7 +293,8 @@
             "confidence": 100
           }
         }
-      }
+      },
+      "updatedAt": "2026-11-30T17:15:14.221Z"
     },
     {
       "matchId": "academica_torreense_20261201",
@@ -269,7 +333,7 @@
       "fotmobMatchId": 5888116,
       "leagueId": 185,
       "leagueName": "Liga Portugal (PRO D1)",
-      "source": "fotmob",
+      "source": null,
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -290,8 +354,8 @@
       "streamAttempts": {},
       "matchUrl": null,
       "matchUrlStatus": "MATCH_URL_PENDING",
-      "matchUrlAttempts": 4,
-      "lastMatchUrlAttemptAt": "2026-11-30T17:15:05.557Z",
+      "matchUrlAttempts": 0,
+      "lastMatchUrlAttemptAt": null,
       "matchUrlSource": null,
       "streamUrl": null,
       "streamHeaders": null,
@@ -300,77 +364,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "streamSearch": {
-        "started": false,
-        "stopped": false,
-        "stopTime": null,
-        "slotsDone": {},
-        "sources": {}
-      },
-      "matchUrlSearch": {
-        "slotsDone": {
-          "t90": true,
-          "t80": true,
-          "t60": true,
-          "t50": true
-        },
-        "sources": {
-          "cakhia": {
-            "matchUrl": null,
-            "status": "MATCH_URL_PENDING",
-            "attempts": 4,
-            "liveAttempts": 0,
-            "lastAttemptAt": "2026-11-30T17:15:05.557Z",
-            "slotsDone": {
-              "t90": true,
-              "t80": true,
-              "t60": true,
-              "t50": true
-            },
-            "confidence": 0
-          },
-          "xoilac": {
-            "matchUrl": null,
-            "status": "MATCH_URL_PENDING",
-            "attempts": 3,
-            "liveAttempts": 0,
-            "lastAttemptAt": "2026-11-30T17:00:19.641Z",
-            "slotsDone": {
-              "t90": true,
-              "t80": true,
-              "t60": true
-            },
-            "confidence": 0
-          },
-          "phut": {
-            "matchUrl": null,
-            "status": "MATCH_URL_PENDING",
-            "attempts": 3,
-            "liveAttempts": 0,
-            "lastAttemptAt": "2026-11-30T17:00:20.597Z",
-            "slotsDone": {
-              "t90": true,
-              "t80": true,
-              "t60": true
-            },
-            "confidence": 0
-          },
-          "socolive": {
-            "matchUrl": null,
-            "status": "MATCH_URL_PENDING",
-            "attempts": 3,
-            "liveAttempts": 0,
-            "lastAttemptAt": "2026-11-30T17:00:22.496Z",
-            "slotsDone": {
-              "t90": true,
-              "t80": true,
-              "t60": true
-            },
-            "confidence": 0
-          }
-        }
-      },
-      "updatedAt": "2026-11-30T17:15:05.581Z"
+      "updatedAt": "2026-11-30T17:15:14.221Z"
     },
     {
       "matchId": "cagliari_ac_milan_20261201",
@@ -480,7 +474,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-11-30T17:15:05.581Z"
+      "updatedAt": "2026-11-30T17:15:14.221Z"
     },
     {
       "matchId": "espanyol_getafe_20261201",
@@ -590,7 +584,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-11-30T17:15:05.581Z"
+      "updatedAt": "2026-11-30T17:15:14.221Z"
     },
     {
       "matchId": "benfica_famalicao_20261201",
@@ -700,7 +694,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-11-30T17:15:05.581Z"
+      "updatedAt": "2026-11-30T17:15:14.222Z"
     },
     {
       "matchId": "casa_pia_ac_braga_20261201",
@@ -810,7 +804,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-11-30T17:15:05.581Z"
+      "updatedAt": "2026-11-30T17:15:14.222Z"
     }
   ],
   "meta": {
