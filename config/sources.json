@@ -25,7 +25,7 @@
       "priority": 450,
       "extractionMethod": "axios-first",
       "domains": [
-        "https://cakhiazbg.tv"
+        "https://cakhiapp.io"
       ],
       "mirrorDomains": [],
       "paths": {
@@ -158,10 +158,10 @@
           ".play-button"
         ]
       },
-      "notes": "https://cakhiazbg.tv/ (cakhiazaa.tv redirects here)",
+      "notes": "https://cakhiapp.io/ (cakhiazaa.tv redirects here)",
       "playbackHeaders": {
         "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
-        "Referer": "https://cakhiazbg.tv/"
+        "Referer": "https://cakhiapp.io/"
       }
     },
     {
@@ -172,7 +172,7 @@
       "extractionMethod": "axios-first",
       "parser": "xoilac",
       "domains": [
-        "https://xoilac365xa.cc/"
+        "https://xoilacxyc.io"
       ],
       "mirrorDomains": [],
       "paths": {
@@ -282,10 +282,10 @@
           ".btn-play"
         ]
       },
-      "notes": "https://xoilac365xa.cc/ (xoilacxbg.tv redirects here)",
+      "notes": "https://xoilacxyc.io/ (xoilacxbg.tv redirects here)",
       "playbackHeaders": {
         "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
-        "Referer": "https://xoilac365xa.cc/"
+        "Referer": "https://xoilacxyc.io/"
       }
     },
     {
@@ -295,7 +295,7 @@
       "priority": 350,
       "extractionMethod": "axios-first",
       "domains": [
-        "https://90phutzan.tv"
+        "https://90phutgg.io"
       ],
       "mirrorDomains": [],
       "paths": {
@@ -419,10 +419,10 @@
           ".play-button"
         ]
       },
-      "notes": "https://90phutzan.tv/ (90phutzba.tv redirects here)",
+      "notes": "https://90phutgg.io/ (90phutzba.tv redirects here)",
       "playbackHeaders": {
         "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
-        "Referer": "https://90phutzan.tv"
+        "Referer": "https://90phutgg.io/"
       }
     },
     {
@@ -433,7 +433,7 @@
       "extractionMethod": "axios-first",
       "parser": "socolive",
       "domains": [
-        "https://socolivezar.tv"
+        "https://socoliveza.tv"
       ],
       "mirrorDomains": [],
       "paths": {
@@ -543,23 +543,24 @@
           ".btn-play"
         ]
       },
-      "notes": "https://socolivezar.tv/",
+      "notes": "https://socoliveza.tv/",
       "playbackHeaders": {
         "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
-        "Referer": "https://socolivezar.tv/"
+        "Referer": "https://socoliveza.tv/"
       }
     },
     {
       "name": "highlight1",
       "enabled": true,
       "type": "highlights",
-      "parser": "dasfootball",
+      "parser": "timesoccer",
       "feed": "highlight1",
       "domains": [
-        "https://dasfootball.com/"
+        "https://timesoccertv.com/"
       ],
       "paths": {
-        "list": "/"
+        "list": "/video/",
+        "page": "/video/page/{page}/"
       },
       "attrs": {
         "href": [
@@ -591,7 +592,10 @@
       "recentDays": 7,
       "retentionDays": 7,
       "maxItems": 8,
-      "notes": "https://dasfootball.com/ homepage. VideoObject JSON-LD includes the Streamable MP4; match day comes from the highlights-YYYY-MM-DD slug."
+      "maxPages": 2,
+      "maxCandidates": 24,
+      "collectTimeoutMs": 150000,
+      "notes": "https://timesoccertv.com/video/ . Keep posts whose article embeds OK.ru or a direct MP4. Blank third-party embeds are skipped."
     },
     {
       "name": "highlight2",
@@ -600,7 +604,7 @@
       "parser": "socolive",
       "feed": "highlight2",
       "domains": [
-        "https://socolivezar.tv/"
+        "https://socolivezq.tv/"
       ],
       "paths": {
         "list": "/video-highlight/",
@@ -649,17 +653,17 @@
       "retentionDays": 5,
       "maxPages": 10,
       "maxItems": 40,
-      "notes": "Socolive video-highlight last 5 days. List host https://socolivezai.tv/. GitHub highlight2.json."
+      "notes": "Socolive video-highlight last 5 days. List host https://socolivezq.tv/. GitHub highlight2.json."
     },
     {
       "name": "results",
       "enabled": true,
       "type": "results",
       "domains": [
-        "https://socolivezar.tv/kqbd/"
+        "https://socolivezu.tv/kqbd/"
       ],
       "paths": {
-        "page": "https://socolivezar.tv/kqbd/",
+        "page": "https://socolivezu.tv/kqbd/",
         "api": "https://fb-api.apiscoreflow.com/football/match/recent/"
       },
       "selectors": {
