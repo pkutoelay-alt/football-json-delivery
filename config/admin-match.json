@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T00:03:57.660+06:30",
+  "generatedAt": "2026-12-07T00:09:50.726+06:30",
   "timezone": "Asia/Yangon",
   "matchCount": 12,
   "matches": [
@@ -180,11 +180,11 @@
       "attempts": 1,
       "validationStatus": "VALIDATING",
       "validationReason": "NOT_FOUND",
-      "lastAttemptAt": "2026-12-06T16:41:23.620Z",
+      "lastAttemptAt": "2026-12-06T16:40:56.645Z",
       "streamSearch": {
         "started": true,
         "stopped": true,
-        "stopTime": "2026-12-07T00:03:52.920+06:30",
+        "stopTime": "2026-12-07T00:09:22.484+06:30",
         "slotsDone": {},
         "sources": {
           "socolive": {
@@ -192,8 +192,8 @@
             "attempts": 1,
             "postKickoffAttempts": 1,
             "lastError": "NOT_FOUND",
-            "lastAttemptAt": "2026-12-06T16:41:23.620Z",
-            "updatedAt": "2026-12-06T16:41:23.620Z",
+            "lastAttemptAt": "2026-12-06T16:40:56.645Z",
+            "updatedAt": "2026-12-06T16:40:56.645Z",
             "slotsDone": {
               "tP25": true
             },
@@ -217,7 +217,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T17:33:57.590Z"
+      "updatedAt": "2026-12-06T17:39:50.574Z"
     },
     {
       "matchId": "tottenham_hotspur_arsenal_20261206",
@@ -296,13 +296,13 @@
       "fotmobMatchId": 5795554,
       "leagueId": 47,
       "leagueName": "English Premier League (EPL)",
-      "source": "socolive",
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
       "featured": false,
       "hasStreams": true,
-      "streamCount": 3,
+      "streamCount": 4,
       "originalNames": {
         "fotmob": {
           "league": "ENG Premier League",
@@ -319,8 +319,8 @@
         {
           "source": "socolive",
           "type": "m3u8",
-          "quality": "HD ROY",
-          "name": "HD ROY",
+          "quality": "NICK",
+          "name": "NICK",
           "url": "https://live1920.myloventransitcdn.com/livecdn/channel-5.m3u8?auth_key=3000001796575265-0-0-254349b13f6fc7cf26dfb12f1890977a",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
@@ -333,7 +333,9 @@
             "Origin": "https://soco.domainkqt.cc"
           },
           "active": true,
-          "checkedAt": null
+          "checkedAt": "2026-12-06T16:41:06.288Z",
+          "validationStatus": "HTTP_403",
+          "validationReason": "HTTP_403"
         },
         {
           "source": "xoilac",
@@ -376,6 +378,27 @@
           },
           "active": true,
           "checkedAt": null
+        },
+        {
+          "source": "cakhia",
+          "type": "m3u8",
+          "quality": "HD ROY",
+          "name": "HD ROY",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://ck.domainkqt.cc/",
+            "Origin": "https://ck.domainkqt.cc",
+            "Cookie": "_ga=GA1.1.1384512163.1796574444; _ga_XXF09PYBD2=GS2.1.s1796574444$o1$g1$t1796574459$j45$l0$h0"
+          },
+          "streamHeaders": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://ck.domainkqt.cc/",
+            "Origin": "https://ck.domainkqt.cc",
+            "Cookie": "_ga=GA1.1.1384512163.1796574444; _ga_XXF09PYBD2=GS2.1.s1796574444$o1$g1$t1796574459$j45$l0$h0"
+          },
+          "active": true,
+          "checkedAt": null
         }
       ],
       "streamAttempts": {
@@ -393,36 +416,35 @@
       "matchUrlAttempts": 0,
       "lastMatchUrlAttemptAt": "2026-12-06T10:26:57.442Z",
       "matchUrlSource": "socolive",
-      "streamUrl": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8",
+      "streamUrl": "https://live1920.myloventransitcdn.com/livecdn/channel-5.m3u8?auth_key=3000001796575265-0-0-254349b13f6fc7cf26dfb12f1890977a",
       "streamHeaders": {
         "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
         "Referer": "https://soco.domainkqt.cc/",
-        "Origin": "https://soco.domainkqt.cc",
-        "Cookie": "_ga=GA1.1.627803497.1796575236; _ga_L29WYVMWTS=GS2.1.s1796575235$o1$g1$t1796575357$j25$l0$h0"
+        "Origin": "https://soco.domainkqt.cc"
       },
       "streamStatus": "AVAILABLE",
       "attempts": 1,
-      "validationStatus": "AVAILABLE",
-      "validationReason": null,
-      "lastAttemptAt": "2026-12-06T16:42:39.986Z",
+      "validationStatus": "HTTP_403",
+      "validationReason": "HTTP_403",
+      "lastAttemptAt": "2026-12-06T16:42:09.106Z",
       "streamSearch": {
         "started": true,
         "stopped": true,
-        "stopTime": "2026-12-07T00:03:52.973+06:30",
+        "stopTime": "2026-12-07T00:09:22.612+06:30",
         "slotsDone": {},
         "sources": {
           "socolive": {
-            "status": "AVAILABLE",
+            "status": "SEARCHING",
             "attempts": 1,
             "postKickoffAttempts": 1,
-            "lastError": null,
-            "lastAttemptAt": "2026-12-06T16:42:39.986Z",
-            "updatedAt": "2026-12-06T16:42:39.986Z",
+            "lastError": "HTTP_403",
+            "lastAttemptAt": "2026-12-06T16:42:09.106Z",
+            "updatedAt": "2026-12-06T16:42:09.106Z",
             "slotsDone": {
               "tP10": true
             },
-            "extractionMethod": "axios",
-            "extractPassComplete": true
+            "extractionMethod": "puppeteer",
+            "extractPassComplete": false
           }
         }
       },
@@ -441,7 +463,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T17:33:57.652Z"
+      "updatedAt": "2026-12-06T17:39:50.718Z"
     },
     {
       "matchId": "elversberg_vfb_stuttgart_20261206",
@@ -534,24 +556,26 @@
         "Cookie": "_ga=GA1.1.627079628.1796575067; _ga_L29WYVMWTS=GS2.1.s1796575066$o1$g1$t1796575138$j59$l0$h0"
       },
       "streamStatus": "AVAILABLE",
-      "attempts": 0,
+      "attempts": 1,
       "validationStatus": "VALIDATING",
-      "validationReason": null,
-      "lastAttemptAt": null,
+      "validationReason": "TIMEOUT",
+      "lastAttemptAt": "2026-12-06T16:46:49.783Z",
       "streamSearch": {
         "started": true,
         "stopped": true,
-        "stopTime": "2026-12-07T00:03:53.013+06:30",
+        "stopTime": "2026-12-07T00:09:22.614+06:30",
         "slotsDone": {},
         "sources": {
           "socolive": {
             "status": "SEARCHING",
-            "attempts": 0,
-            "postKickoffAttempts": 0,
-            "lastError": null,
-            "lastAttemptAt": null,
-            "updatedAt": "2026-12-06T16:40:20.131Z",
-            "slotsDone": {},
+            "attempts": 1,
+            "postKickoffAttempts": 1,
+            "lastError": "TIMEOUT",
+            "lastAttemptAt": "2026-12-06T16:46:49.783Z",
+            "updatedAt": "2026-12-06T16:46:49.783Z",
+            "slotsDone": {
+              "tP10": true
+            },
             "extractionMethod": null,
             "extractPassComplete": false
           }
@@ -572,7 +596,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T17:33:57.657Z"
+      "updatedAt": "2026-12-06T17:39:50.719Z"
     },
     {
       "matchId": "juventus_udinese_20261206",
@@ -703,7 +727,7 @@
             "Origin": "https://ck.domainkqt.cc"
           },
           "active": true,
-          "checkedAt": "2026-12-06T17:07:05.346Z",
+          "checkedAt": "2026-12-06T16:47:44.115Z",
           "validationStatus": "AVAILABLE",
           "validationReason": null
         },
@@ -724,7 +748,9 @@
             "Origin": "https://xl365.domainkqt.cc"
           },
           "active": true,
-          "checkedAt": null
+          "checkedAt": "2026-12-06T16:55:41.028Z",
+          "validationStatus": "HTTP_403",
+          "validationReason": "HTTP_403"
         }
       ],
       "streamAttempts": {
@@ -740,7 +766,7 @@
       "matchUrl": "https://socolivezba.tv/truc-tiep/juventus-vs-udinese-luc-0000-ngay-07-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
       "matchUrlAttempts": 1,
-      "lastMatchUrlAttemptAt": "2026-12-06T16:39:57.950Z",
+      "lastMatchUrlAttemptAt": "2026-12-06T16:39:56.989Z",
       "matchUrlSource": "socolive",
       "streamUrl": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8",
       "streamHeaders": {
@@ -752,11 +778,11 @@
       "attempts": 1,
       "validationStatus": "AVAILABLE",
       "validationReason": null,
-      "lastAttemptAt": "2026-12-06T17:15:26.411Z",
+      "lastAttemptAt": "2026-12-06T17:23:23.074Z",
       "streamSearch": {
         "started": true,
         "stopped": true,
-        "stopTime": "2026-12-07T00:03:53.092+06:30",
+        "stopTime": "2026-12-07T00:09:22.690+06:30",
         "slotsDone": {},
         "sources": {
           "cakhia": {
@@ -764,8 +790,8 @@
             "attempts": 1,
             "postKickoffAttempts": 0,
             "lastError": null,
-            "lastAttemptAt": "2026-12-06T17:15:26.411Z",
-            "updatedAt": "2026-12-06T17:15:26.411Z",
+            "lastAttemptAt": "2026-12-06T16:49:16.724Z",
+            "updatedAt": "2026-12-06T16:49:16.724Z",
             "slotsDone": {
               "t20": true
             },
@@ -774,23 +800,27 @@
           },
           "xoilac": {
             "status": "SEARCHING",
-            "attempts": 0,
+            "attempts": 1,
             "postKickoffAttempts": 0,
-            "lastError": null,
-            "lastAttemptAt": null,
-            "updatedAt": "2026-12-06T16:40:20.132Z",
-            "slotsDone": {},
-            "extractionMethod": null,
+            "lastError": "HTTP_403",
+            "lastAttemptAt": "2026-12-06T17:14:19.114Z",
+            "updatedAt": "2026-12-06T17:14:19.114Z",
+            "slotsDone": {
+              "t20": true
+            },
+            "extractionMethod": "puppeteer",
             "extractPassComplete": false
           },
           "phut": {
             "status": "SEARCHING",
-            "attempts": 0,
+            "attempts": 1,
             "postKickoffAttempts": 0,
-            "lastError": null,
-            "lastAttemptAt": null,
-            "updatedAt": "2026-12-06T16:40:20.132Z",
-            "slotsDone": {},
+            "lastError": "NOT_FOUND",
+            "lastAttemptAt": "2026-12-06T17:23:23.074Z",
+            "updatedAt": "2026-12-06T17:23:23.074Z",
+            "slotsDone": {
+              "t20": true
+            },
             "extractionMethod": null,
             "extractPassComplete": false
           },
@@ -800,7 +830,7 @@
             "postKickoffAttempts": 0,
             "lastError": null,
             "lastAttemptAt": null,
-            "updatedAt": "2026-12-06T16:40:20.132Z",
+            "updatedAt": "2026-12-06T16:40:19.727Z",
             "slotsDone": {},
             "extractionMethod": null,
             "extractPassComplete": false
@@ -827,7 +857,7 @@
             "status": "MATCH_URL_CONFIRMED",
             "attempts": 1,
             "liveAttempts": 0,
-            "lastAttemptAt": "2026-12-06T16:39:23.684Z",
+            "lastAttemptAt": "2026-12-06T16:39:31.283Z",
             "slotsDone": {
               "t30": true
             },
@@ -838,7 +868,7 @@
             "status": "MATCH_URL_CONFIRMED",
             "attempts": 1,
             "liveAttempts": 0,
-            "lastAttemptAt": "2026-12-06T16:39:40.640Z",
+            "lastAttemptAt": "2026-12-06T16:39:42.306Z",
             "slotsDone": {
               "t30": true
             },
@@ -849,7 +879,7 @@
             "status": "MATCH_URL_CONFIRMED",
             "attempts": 1,
             "liveAttempts": 0,
-            "lastAttemptAt": "2026-12-06T16:39:57.950Z",
+            "lastAttemptAt": "2026-12-06T16:39:56.989Z",
             "slotsDone": {
               "t30": true
             },
@@ -857,7 +887,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T17:33:57.657Z"
+      "updatedAt": "2026-12-06T17:39:50.719Z"
     },
     {
       "matchId": "getafe_valencia_20261207",
@@ -965,12 +995,13 @@
         "t15": true,
         "t10": true,
         "t5": true,
-        "t0": true
+        "t0": true,
+        "tP5": true
       },
       "matchUrl": "https://cakhiazcf.tv/truc-tiep/getafe-vs-valencia-cf-luc-0030-ngay-07-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
       "matchUrlAttempts": 1,
-      "lastMatchUrlAttemptAt": "2026-12-06T16:40:14.953Z",
+      "lastMatchUrlAttemptAt": "2026-12-06T16:40:14.580Z",
       "matchUrlSource": "cakhia",
       "streamUrl": null,
       "streamHeaders": null,
@@ -1008,7 +1039,7 @@
             "status": "MATCH_URL_CONFIRMED",
             "attempts": 1,
             "liveAttempts": 0,
-            "lastAttemptAt": "2026-12-06T16:39:42.965Z",
+            "lastAttemptAt": "2026-12-06T16:39:44.011Z",
             "slotsDone": {
               "t50": true
             },
@@ -1019,7 +1050,7 @@
             "status": "MATCH_URL_CONFIRMED",
             "attempts": 1,
             "liveAttempts": 0,
-            "lastAttemptAt": "2026-12-06T16:39:59.962Z",
+            "lastAttemptAt": "2026-12-06T16:39:59.511Z",
             "slotsDone": {
               "t50": true
             },
@@ -1030,7 +1061,7 @@
             "status": "MATCH_URL_CONFIRMED",
             "attempts": 1,
             "liveAttempts": 0,
-            "lastAttemptAt": "2026-12-06T16:40:14.953Z",
+            "lastAttemptAt": "2026-12-06T16:40:14.580Z",
             "slotsDone": {
               "t50": true
             },
@@ -1038,7 +1069,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T17:33:57.657Z"
+      "updatedAt": "2026-12-06T17:39:50.719Z"
     },
     {
       "matchId": "estoril_vitoria_de_guimaraes_20261207",
@@ -1146,7 +1177,7 @@
       "matchUrl": "https://socolivezba.tv/truc-tiep/estoril-vs-vitoria-guimaraes-luc-0100-ngay-07-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
       "matchUrlAttempts": 1,
-      "lastMatchUrlAttemptAt": "2026-12-06T16:40:02.227Z",
+      "lastMatchUrlAttemptAt": "2026-12-06T16:40:01.970Z",
       "matchUrlSource": "socolive",
       "streamUrl": null,
       "streamHeaders": null,
@@ -1194,7 +1225,7 @@
             "status": "MATCH_URL_FOUND",
             "attempts": 1,
             "liveAttempts": 0,
-            "lastAttemptAt": "2026-12-06T16:39:45.779Z",
+            "lastAttemptAt": "2026-12-06T16:39:45.607Z",
             "slotsDone": {
               "t80": true
             },
@@ -1205,7 +1236,7 @@
             "status": "MATCH_URL_FOUND",
             "attempts": 1,
             "liveAttempts": 0,
-            "lastAttemptAt": "2026-12-06T16:40:02.227Z",
+            "lastAttemptAt": "2026-12-06T16:40:01.970Z",
             "slotsDone": {
               "t80": true
             },
@@ -1213,7 +1244,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T17:33:57.658Z"
+      "updatedAt": "2026-12-06T17:39:50.722Z"
     },
     {
       "matchId": "benfica_b_lusitania_lourosa_20261207",
@@ -1288,7 +1319,7 @@
       "matchUrl": "https://socolivezba.tv/truc-tiep/sl-benfica-b-vs-lusitania-fc-luc-0100-ngay-07-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
       "matchUrlAttempts": 1,
-      "lastMatchUrlAttemptAt": "2026-12-06T16:40:05.165Z",
+      "lastMatchUrlAttemptAt": "2026-12-06T16:40:04.767Z",
       "matchUrlSource": "socolive",
       "streamUrl": null,
       "streamHeaders": null,
@@ -1324,7 +1355,7 @@
             "status": "MATCH_URL_PENDING",
             "attempts": 1,
             "liveAttempts": 0,
-            "lastAttemptAt": "2026-12-06T16:39:31.373Z",
+            "lastAttemptAt": "2026-12-06T16:39:33.656Z",
             "slotsDone": {
               "t80": true
             },
@@ -1335,7 +1366,7 @@
             "status": "MATCH_URL_PENDING",
             "attempts": 1,
             "liveAttempts": 0,
-            "lastAttemptAt": "2026-12-06T16:39:48.227Z",
+            "lastAttemptAt": "2026-12-06T16:39:48.610Z",
             "slotsDone": {
               "t80": true
             },
@@ -1346,7 +1377,7 @@
             "status": "MATCH_URL_PENDING",
             "attempts": 1,
             "liveAttempts": 0,
-            "lastAttemptAt": "2026-12-06T16:40:05.165Z",
+            "lastAttemptAt": "2026-12-06T16:40:04.767Z",
             "slotsDone": {
               "t80": true
             },
@@ -1354,7 +1385,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T17:33:57.658Z"
+      "updatedAt": "2026-12-06T17:39:50.722Z"
     },
     {
       "matchId": "torreense_sporting_cp_b_20261207",
@@ -1449,7 +1480,7 @@
       "matchUrl": "https://socolivezba.tv/truc-tiep/scu-torreense-vs-sporting-cp-b-luc-0100-ngay-07-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
       "matchUrlAttempts": 1,
-      "lastMatchUrlAttemptAt": "2026-12-06T16:40:07.640Z",
+      "lastMatchUrlAttemptAt": "2026-12-06T16:40:07.187Z",
       "matchUrlSource": "socolive",
       "streamUrl": null,
       "streamHeaders": null,
@@ -1485,7 +1516,7 @@
             "status": "MATCH_URL_PENDING",
             "attempts": 1,
             "liveAttempts": 0,
-            "lastAttemptAt": "2026-12-06T16:39:34.327Z",
+            "lastAttemptAt": "2026-12-06T16:39:36.149Z",
             "slotsDone": {
               "t80": true
             },
@@ -1496,7 +1527,7 @@
             "status": "MATCH_URL_PENDING",
             "attempts": 1,
             "liveAttempts": 0,
-            "lastAttemptAt": "2026-12-06T16:39:50.819Z",
+            "lastAttemptAt": "2026-12-06T16:39:50.951Z",
             "slotsDone": {
               "t80": true
             },
@@ -1507,7 +1538,7 @@
             "status": "MATCH_URL_PENDING",
             "attempts": 1,
             "liveAttempts": 0,
-            "lastAttemptAt": "2026-12-06T16:40:07.640Z",
+            "lastAttemptAt": "2026-12-06T16:40:07.187Z",
             "slotsDone": {
               "t80": true
             },
@@ -1515,7 +1546,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T17:33:57.658Z"
+      "updatedAt": "2026-12-06T17:39:50.722Z"
     },
     {
       "matchId": "ac_milan_parma_20261207",
@@ -1649,7 +1680,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T17:33:57.658Z"
+      "updatedAt": "2026-12-06T17:39:50.722Z"
     },
     {
       "matchId": "olympique_marseille_nice_20261207",
@@ -1783,7 +1814,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T17:33:57.658Z"
+      "updatedAt": "2026-12-06T17:39:50.723Z"
     },
     {
       "matchId": "atletico_madrid_real_betis_20261207",
@@ -1917,7 +1948,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T17:33:57.658Z"
+      "updatedAt": "2026-12-06T17:39:50.723Z"
     },
     {
       "matchId": "famalicao_academico_viseu_20261207",
@@ -2051,7 +2082,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T17:33:57.658Z"
+      "updatedAt": "2026-12-06T17:39:50.723Z"
     }
   ],
   "meta": {
