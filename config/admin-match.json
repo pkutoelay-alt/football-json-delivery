@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T03:10:05.061+06:30",
+  "generatedAt": "2026-12-07T03:12:03.761+06:30",
   "timezone": "Asia/Yangon",
   "matchCount": 10,
   "matches": [
@@ -182,7 +182,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-06T20:40:05.056Z",
+      "updatedAt": "2026-12-06T20:42:03.495Z",
       "matchUrlSearch": {
         "slotsDone": {
           "t30": true
@@ -393,7 +393,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-06T20:40:05.057Z",
+      "updatedAt": "2026-12-06T20:42:03.667Z",
       "matchUrlSearch": {
         "slotsDone": {
           "t30": true
@@ -616,7 +616,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-06T20:40:05.057Z",
+      "updatedAt": "2026-12-06T20:42:03.668Z",
       "matchUrlSearch": {
         "slotsDone": {
           "t30": true
@@ -745,13 +745,13 @@
       "fotmobMatchId": 5887694,
       "leagueId": 61,
       "leagueName": "Liga Portugal (PRO D1)",
-      "source": "fotmob",
+      "source": "socolive",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
       "featured": false,
       "hasStreams": true,
-      "streamCount": 1,
+      "streamCount": 2,
       "originalNames": {
         "fotmob": {
           "league": "Liga Portugal",
@@ -765,6 +765,27 @@
         "socolive": "https://socolivezba.tv/truc-tiep/fc-famalicao-vs-viseu-luc-0330-ngay-07-12-2026/"
       },
       "streams": [
+        {
+          "source": "socolive",
+          "type": "m3u8",
+          "quality": "HD HIRO",
+          "name": "HD HIRO",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel14.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://soco.domainkqt.cc/",
+            "Origin": "https://soco.domainkqt.cc",
+            "Cookie": "_ga=GA1.1.1531146203.1796589614; _ga_L29WYVMWTS=GS2.1.s1796589614$o1$g1$t1796589630$j44$l0$h0"
+          },
+          "streamHeaders": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://soco.domainkqt.cc/",
+            "Origin": "https://soco.domainkqt.cc",
+            "Cookie": "_ga=GA1.1.1531146203.1796589614; _ga_L29WYVMWTS=GS2.1.s1796589614$o1$g1$t1796589630$j44$l0$h0"
+          },
+          "active": true,
+          "checkedAt": "2026-12-06T20:41:58.437Z"
+        },
         {
           "source": "socolive",
           "type": "m3u8",
@@ -800,17 +821,18 @@
       "matchUrlAttempts": 1,
       "lastMatchUrlAttemptAt": "2026-12-06T19:30:36.674Z",
       "matchUrlSource": "socolive",
-      "streamUrl": "https://live1920.myloventransitcdn.com/livecdn/channel-14.m3u8?auth_key=3000001796589266-0-0-2ca378c9be3a26c02b0480774286f384",
+      "streamUrl": "https://live3979.zundrixmediapipeline.com/live/channel14.m3u8",
       "streamHeaders": {
         "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
         "Referer": "https://soco.domainkqt.cc/",
-        "Origin": "https://soco.domainkqt.cc"
+        "Origin": "https://soco.domainkqt.cc",
+        "Cookie": "_ga=GA1.1.1531146203.1796589614; _ga_L29WYVMWTS=GS2.1.s1796589614$o1$g1$t1796589630$j44$l0$h0"
       },
       "streamStatus": "AVAILABLE",
-      "attempts": 1,
-      "validationStatus": "HTTP_403",
-      "validationReason": "HTTP_403",
-      "lastAttemptAt": "2026-12-06T20:36:28.900Z",
+      "attempts": 2,
+      "validationStatus": "AVAILABLE",
+      "validationReason": null,
+      "lastAttemptAt": "2026-12-06T20:41:58.437Z",
       "streamSearch": {
         "started": true,
         "stopped": false,
@@ -818,17 +840,18 @@
         "slotsDone": {},
         "sources": {
           "socolive": {
-            "status": "SEARCHING",
-            "attempts": 1,
-            "postKickoffAttempts": 1,
-            "lastError": "HTTP_403",
-            "lastAttemptAt": "2026-12-06T20:36:28.900Z",
-            "updatedAt": "2026-12-06T20:40:05.031Z",
+            "status": "AVAILABLE",
+            "attempts": 2,
+            "postKickoffAttempts": 2,
+            "lastError": null,
+            "lastAttemptAt": "2026-12-06T20:41:58.437Z",
+            "updatedAt": "2026-12-06T20:41:58.437Z",
             "slotsDone": {
-              "t0": true
+              "t0": true,
+              "tP10": true
             },
-            "extractionMethod": "puppeteer",
-            "extractPassComplete": false
+            "extractionMethod": "axios",
+            "extractPassComplete": true
           }
         }
       },
@@ -882,7 +905,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T20:40:05.057Z"
+      "updatedAt": "2026-12-06T20:42:03.668Z"
     },
     {
       "matchId": "venezia_sassuolo_20261208",
@@ -962,7 +985,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-06T20:40:05.058Z"
+      "updatedAt": "2026-12-06T20:42:03.699Z"
     },
     {
       "matchId": "uniao_de_leiria_chaves_20261208",
@@ -1062,7 +1085,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-06T20:40:05.058Z"
+      "updatedAt": "2026-12-06T20:42:03.700Z"
     },
     {
       "matchId": "fiorentina_cagliari_20261208",
@@ -1172,7 +1195,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-06T20:40:05.058Z"
+      "updatedAt": "2026-12-06T20:42:03.700Z"
     },
     {
       "matchId": "sevilla_malaga_20261208",
@@ -1282,7 +1305,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-06T20:40:05.058Z"
+      "updatedAt": "2026-12-06T20:42:03.700Z"
     },
     {
       "matchId": "alverca_moreirense_20261208",
@@ -1362,7 +1385,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-06T20:40:05.060Z"
+      "updatedAt": "2026-12-06T20:42:03.719Z"
     },
     {
       "matchId": "amarante_fc_avs_futebol_sad_20261208",
@@ -1421,7 +1444,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-06T20:40:05.061Z"
+      "updatedAt": "2026-12-06T20:42:03.720Z"
     }
   ],
   "meta": {
