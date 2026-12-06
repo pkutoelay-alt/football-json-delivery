@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T20:00:04.054+06:30",
+  "generatedAt": "2026-12-06T20:05:43.378+06:30",
   "timezone": "Asia/Yangon",
   "matchCount": 23,
   "matches": [
@@ -81,7 +81,7 @@
       "fotmobMatchId": 5836972,
       "leagueId": 1000001801,
       "leagueName": "English Championship (ENG LCH)",
-      "source": "xoilac",
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -104,7 +104,8 @@
         }
       },
       "sourcePages": {
-        "socolive": "https://socolivezba.tv/truc-tiep/burnley-vs-preston-north-luc-1900-ngay-06-12-2026/"
+        "socolive": "https://socolivezba.tv/truc-tiep/burnley-vs-preston-north-luc-1900-ngay-06-12-2026/",
+        "xoilac": "https://xoilacvcb.tv/truc-tiep/burnley-vs-preston-north-luc-1900-ngay-06-12-2026/"
       },
       "streams": [
         {
@@ -126,7 +127,7 @@
             "Cookie": "_ga=GA1.1.423348920.1796556676; _ga_S52WSRDB70=GS2.1.s1796556676$o1$g1$t1796557359$j60$l0$h0"
           },
           "active": true,
-          "checkedAt": null
+          "checkedAt": "2026-12-06T11:42:02.798Z"
         },
         {
           "source": "socolive",
@@ -145,14 +146,23 @@
             "Origin": "https://soco.domainkqt.cc"
           },
           "active": true,
-          "checkedAt": null
+          "checkedAt": "2026-12-06T11:42:55.270Z"
         }
       ],
-      "streamAttempts": {},
+      "streamAttempts": {
+        "t30": true,
+        "t20": true,
+        "t15": true,
+        "t10": true,
+        "t5": true,
+        "t0": true,
+        "tP5": true,
+        "tP10": true
+      },
       "matchUrl": "https://socolivezba.tv/truc-tiep/burnley-vs-preston-north-luc-1900-ngay-06-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
-      "matchUrlAttempts": 0,
-      "lastMatchUrlAttemptAt": "2026-12-06T10:21:53.131Z",
+      "matchUrlAttempts": 2,
+      "lastMatchUrlAttemptAt": "2026-12-06T11:45:32.650Z",
       "matchUrlSource": "socolive",
       "streamUrl": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8",
       "streamHeaders": {
@@ -162,12 +172,58 @@
         "Cookie": "_ga=GA1.1.423348920.1796556676; _ga_S52WSRDB70=GS2.1.s1796556676$o1$g1$t1796557359$j60$l0$h0"
       },
       "streamStatus": "AVAILABLE",
-      "attempts": 0,
+      "attempts": 2,
       "validationStatus": null,
       "validationReason": null,
-      "lastAttemptAt": null,
-      "matchUrlSearch": {
+      "lastAttemptAt": "2026-12-06T12:29:24.690Z",
+      "streamSearch": {
+        "started": true,
+        "stopped": true,
+        "stopTime": "2026-12-06T18:59:33.331+06:30",
         "slotsDone": {},
+        "sources": {
+          "xoilac": {
+            "status": "SEARCHING",
+            "attempts": 2,
+            "postKickoffAttempts": 0,
+            "lastError": "NOT_FOUND",
+            "lastAttemptAt": "2026-12-06T12:29:24.690Z",
+            "updatedAt": "2026-12-06T12:29:24.690Z",
+            "slotsDone": {
+              "t30": true,
+              "t20": true
+            },
+            "extractionMethod": "axios",
+            "extractPassComplete": true
+          },
+          "socolive": {
+            "status": "SEARCHING",
+            "attempts": 1,
+            "postKickoffAttempts": 0,
+            "lastError": "HTTP_403",
+            "lastAttemptAt": "2026-12-06T11:44:52.703Z",
+            "updatedAt": "2026-12-06T11:45:37.679Z",
+            "slotsDone": {
+              "t30": true
+            },
+            "extractionMethod": "puppeteer",
+            "extractPassComplete": false
+          },
+          "manual": {
+            "status": "AVAILABLE",
+            "attempts": 1,
+            "postKickoffAttempts": 0,
+            "lastError": null,
+            "lastAttemptAt": null,
+            "updatedAt": "2026-12-06T11:45:37.677Z",
+            "slotsDone": {}
+          }
+        }
+      },
+      "matchUrlSearch": {
+        "slotsDone": {
+          "t30": true
+        },
         "sources": {
           "socolive": {
             "matchUrl": "https://socolivezba.tv/truc-tiep/burnley-vs-preston-north-luc-1900-ngay-06-12-2026/",
@@ -178,10 +234,43 @@
             "slotsDone": {},
             "confidence": 100,
             "manual": true
+          },
+          "cakhia": {
+            "matchUrl": null,
+            "status": "MATCH_URL_PENDING",
+            "attempts": 2,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T11:45:22.566Z",
+            "slotsDone": {
+              "t30": true
+            },
+            "confidence": 0
+          },
+          "xoilac": {
+            "matchUrl": "https://xoilacvcb.tv/truc-tiep/burnley-vs-preston-north-luc-1900-ngay-06-12-2026/",
+            "status": "MATCH_URL_FOUND",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T11:30:20.485Z",
+            "slotsDone": {
+              "t30": true
+            },
+            "confidence": 89
+          },
+          "phut": {
+            "matchUrl": null,
+            "status": "MATCH_URL_PENDING",
+            "attempts": 2,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T11:45:32.650Z",
+            "slotsDone": {
+              "t30": true
+            },
+            "confidence": 0
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.050Z"
+      "updatedAt": "2026-12-06T13:35:43.314Z"
     },
     {
       "matchId": "osasuna_elche_20261206",
@@ -260,7 +349,7 @@
       "fotmobMatchId": 5868156,
       "leagueId": 87,
       "leagueName": "La Liga",
-      "source": "cakhia",
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -277,7 +366,10 @@
         }
       },
       "sourcePages": {
-        "socolive": "https://socolivezba.tv/truc-tiep/osasuna-vs-elche-cf-luc-2000-ngay-06-12-2026/"
+        "socolive": "https://socolivezba.tv/truc-tiep/osasuna-vs-elche-cf-luc-2000-ngay-06-12-2026/",
+        "cakhia": "https://cakhiazkk.cc/truc-tiep/osasuna-vs-elche-cf-luc-2000-ngay-06-12-2026/",
+        "xoilac": "https://xoilacvcb.tv/truc-tiep/osasuna-vs-elche-cf-luc-2000-ngay-06-12-2026/",
+        "phut": "https://90phutzf.tv/truc-tiep/osasuna-vs-elche-cf-luc-2000-ngay-06-12-2026/"
       },
       "streams": [
         {
@@ -299,7 +391,7 @@
             "Cookie": "_ga=GA1.1.1085026826.1796560279; _ga_XXF09PYBD2=GS2.1.s1796560278$o1$g1$t1796560293$j45$l0$h0"
           },
           "active": true,
-          "checkedAt": null
+          "checkedAt": "2026-12-06T12:31:15.511Z"
         },
         {
           "source": "xoilac",
@@ -318,14 +410,23 @@
             "Origin": "https://xl365.domainkqt.cc"
           },
           "active": true,
-          "checkedAt": null
+          "checkedAt": "2026-12-06T12:31:44.068Z"
         }
       ],
-      "streamAttempts": {},
+      "streamAttempts": {
+        "t30": true,
+        "t20": true,
+        "t15": true,
+        "t10": true,
+        "t5": true,
+        "t0": true,
+        "tP5": true,
+        "tP10": true
+      },
       "matchUrl": "https://socolivezba.tv/truc-tiep/osasuna-vs-elche-cf-luc-2000-ngay-06-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
-      "matchUrlAttempts": 0,
-      "lastMatchUrlAttemptAt": "2026-12-06T10:22:17.736Z",
+      "matchUrlAttempts": 1,
+      "lastMatchUrlAttemptAt": "2026-12-06T11:30:34.069Z",
       "matchUrlSource": "socolive",
       "streamUrl": "https://live3979.zundrixmediapipeline.com/live/channel5.m3u8",
       "streamHeaders": {
@@ -335,12 +436,106 @@
         "Cookie": "_ga=GA1.1.1085026826.1796560279; _ga_XXF09PYBD2=GS2.1.s1796560278$o1$g1$t1796560293$j45$l0$h0"
       },
       "streamStatus": "AVAILABLE",
-      "attempts": 0,
-      "validationStatus": null,
-      "validationReason": null,
-      "lastAttemptAt": null,
+      "attempts": 4,
+      "validationStatus": "VALIDATING",
+      "validationReason": "NOT_FOUND",
+      "lastAttemptAt": "2026-12-06T13:29:21.433Z",
+      "streamSearch": {
+        "started": true,
+        "stopped": true,
+        "stopTime": "2026-12-06T20:05:42.397+06:30",
+        "slotsDone": {
+          "t30": true,
+          "t20": true,
+          "t10": true,
+          "t5": true,
+          "t0": true
+        },
+        "sources": {
+          "cakhia": {
+            "status": "SEARCHING",
+            "attempts": 10,
+            "postKickoffAttempts": 4,
+            "lastError": "NOT_FOUND",
+            "lastAttemptAt": "2026-12-06T13:28:56.150Z",
+            "updatedAt": "2026-12-06T13:28:56.150Z",
+            "slotsDone": {
+              "t30": true,
+              "t20": true,
+              "t10": true,
+              "t5": true,
+              "t0": true,
+              "tP5": true,
+              "tP10": true,
+              "tP25": true
+            },
+            "extractionMethod": "axios",
+            "extractPassComplete": true
+          },
+          "xoilac": {
+            "status": "SEARCHING",
+            "attempts": 10,
+            "postKickoffAttempts": 4,
+            "lastError": "NOT_FOUND",
+            "lastAttemptAt": "2026-12-06T13:29:21.433Z",
+            "updatedAt": "2026-12-06T13:29:21.433Z",
+            "slotsDone": {
+              "t30": true,
+              "t20": true,
+              "t10": true,
+              "t5": true,
+              "t0": true,
+              "tP5": true,
+              "tP10": true,
+              "tP25": true
+            },
+            "extractionMethod": "puppeteer",
+            "extractPassComplete": false
+          },
+          "phut": {
+            "status": "SEARCHING",
+            "attempts": 9,
+            "postKickoffAttempts": 3,
+            "lastError": "NOT_FOUND",
+            "lastAttemptAt": "2026-12-06T13:24:14.052Z",
+            "updatedAt": "2026-12-06T13:28:33.073Z",
+            "slotsDone": {
+              "t30": true,
+              "t20": true,
+              "t10": true,
+              "t5": true,
+              "t0": true,
+              "tP5": true,
+              "tP10": true
+            },
+            "extractionMethod": null,
+            "extractPassComplete": false
+          },
+          "socolive": {
+            "status": "SEARCHING",
+            "attempts": 9,
+            "postKickoffAttempts": 3,
+            "lastError": "NOT_FOUND",
+            "lastAttemptAt": "2026-12-06T13:25:41.609Z",
+            "updatedAt": "2026-12-06T13:28:33.074Z",
+            "slotsDone": {
+              "t30": true,
+              "t20": true,
+              "t10": true,
+              "t5": true,
+              "t0": true,
+              "tP5": true,
+              "tP10": true
+            },
+            "extractionMethod": null,
+            "extractPassComplete": false
+          }
+        }
+      },
       "matchUrlSearch": {
-        "slotsDone": {},
+        "slotsDone": {
+          "t90": true
+        },
         "sources": {
           "socolive": {
             "matchUrl": "https://socolivezba.tv/truc-tiep/osasuna-vs-elche-cf-luc-2000-ngay-06-12-2026/",
@@ -351,10 +546,43 @@
             "slotsDone": {},
             "confidence": 100,
             "manual": true
+          },
+          "cakhia": {
+            "matchUrl": "https://cakhiazkk.cc/truc-tiep/osasuna-vs-elche-cf-luc-2000-ngay-06-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T11:30:17.071Z",
+            "slotsDone": {
+              "t90": true
+            },
+            "confidence": 100
+          },
+          "xoilac": {
+            "matchUrl": "https://xoilacvcb.tv/truc-tiep/osasuna-vs-elche-cf-luc-2000-ngay-06-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T11:30:25.650Z",
+            "slotsDone": {
+              "t90": true
+            },
+            "confidence": 100
+          },
+          "phut": {
+            "matchUrl": "https://90phutzf.tv/truc-tiep/osasuna-vs-elche-cf-luc-2000-ngay-06-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T11:30:34.069Z",
+            "slotsDone": {
+              "t90": true
+            },
+            "confidence": 100
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.051Z"
+      "updatedAt": "2026-12-06T13:35:43.351Z"
     },
     {
       "matchId": "everton_fulham_20261206",
@@ -433,7 +661,7 @@
       "fotmobMatchId": 5795549,
       "leagueId": 47,
       "leagueName": "English Premier League (EPL)",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -450,14 +678,19 @@
         }
       },
       "sourcePages": {
-        "socolive": "https://socolivezba.tv/truc-tiep/everton-vs-fulham-luc-2100-ngay-06-12-2026/"
+        "socolive": "https://socolivezba.tv/truc-tiep/everton-vs-fulham-luc-2100-ngay-06-12-2026/",
+        "cakhia": "https://cakhiazcf.tv/truc-tiep/everton-vs-fulham-luc-2100-ngay-06-12-2026/",
+        "xoilac": "https://xoilacvcb.tv/truc-tiep/everton-vs-fulham-luc-2100-ngay-06-12-2026/",
+        "phut": "https://90phutzf.tv/truc-tiep/everton-vs-fulham-luc-2100-ngay-06-12-2026/"
       },
       "streams": [],
-      "streamAttempts": {},
+      "streamAttempts": {
+        "t30": true
+      },
       "matchUrl": "https://socolivezba.tv/truc-tiep/everton-vs-fulham-luc-2100-ngay-06-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
-      "matchUrlAttempts": 0,
-      "lastMatchUrlAttemptAt": "2026-12-06T10:22:39.674Z",
+      "matchUrlAttempts": 1,
+      "lastMatchUrlAttemptAt": "2026-12-06T12:30:51.172Z",
       "matchUrlSource": "socolive",
       "streamUrl": null,
       "streamHeaders": null,
@@ -466,8 +699,17 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "matchUrlSearch": {
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
         "slotsDone": {},
+        "sources": {}
+      },
+      "matchUrlSearch": {
+        "slotsDone": {
+          "t90": true
+        },
         "sources": {
           "socolive": {
             "matchUrl": "https://socolivezba.tv/truc-tiep/everton-vs-fulham-luc-2100-ngay-06-12-2026/",
@@ -478,10 +720,43 @@
             "slotsDone": {},
             "confidence": 100,
             "manual": true
+          },
+          "cakhia": {
+            "matchUrl": "https://cakhiazcf.tv/truc-tiep/everton-vs-fulham-luc-2100-ngay-06-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T12:30:21.856Z",
+            "slotsDone": {
+              "t90": true
+            },
+            "confidence": 100
+          },
+          "xoilac": {
+            "matchUrl": "https://xoilacvcb.tv/truc-tiep/everton-vs-fulham-luc-2100-ngay-06-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T12:30:36.665Z",
+            "slotsDone": {
+              "t90": true
+            },
+            "confidence": 100
+          },
+          "phut": {
+            "matchUrl": "https://90phutzf.tv/truc-tiep/everton-vs-fulham-luc-2100-ngay-06-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T12:30:51.172Z",
+            "slotsDone": {
+              "t90": true
+            },
+            "confidence": 100
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.052Z"
+      "updatedAt": "2026-12-06T13:35:43.351Z"
     },
     {
       "matchId": "newcastle_united_sunderland_20261206",
@@ -560,7 +835,7 @@
       "fotmobMatchId": 5795552,
       "leagueId": 47,
       "leagueName": "English Premier League (EPL)",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -577,14 +852,19 @@
         }
       },
       "sourcePages": {
-        "socolive": "https://socolivezba.tv/truc-tiep/newcastle-united-vs-sunderland-luc-2100-ngay-06-12-2026/"
+        "socolive": "https://socolivezba.tv/truc-tiep/newcastle-united-vs-sunderland-luc-2100-ngay-06-12-2026/",
+        "cakhia": "https://cakhiazcf.tv/truc-tiep/newcastle-united-vs-sunderland-luc-2100-ngay-06-12-2026/",
+        "xoilac": "https://xoilacvcb.tv/truc-tiep/newcastle-united-vs-sunderland-luc-2100-ngay-06-12-2026/",
+        "phut": "https://90phutzf.tv/truc-tiep/newcastle-united-vs-sunderland-luc-2100-ngay-06-12-2026/"
       },
       "streams": [],
-      "streamAttempts": {},
+      "streamAttempts": {
+        "t30": true
+      },
       "matchUrl": "https://socolivezba.tv/truc-tiep/newcastle-united-vs-sunderland-luc-2100-ngay-06-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
-      "matchUrlAttempts": 0,
-      "lastMatchUrlAttemptAt": "2026-12-06T10:23:20.762Z",
+      "matchUrlAttempts": 1,
+      "lastMatchUrlAttemptAt": "2026-12-06T12:30:54.087Z",
       "matchUrlSource": "socolive",
       "streamUrl": null,
       "streamHeaders": null,
@@ -593,8 +873,17 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "matchUrlSearch": {
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
         "slotsDone": {},
+        "sources": {}
+      },
+      "matchUrlSearch": {
+        "slotsDone": {
+          "t90": true
+        },
         "sources": {
           "socolive": {
             "matchUrl": "https://socolivezba.tv/truc-tiep/newcastle-united-vs-sunderland-luc-2100-ngay-06-12-2026/",
@@ -605,10 +894,43 @@
             "slotsDone": {},
             "confidence": 100,
             "manual": true
+          },
+          "cakhia": {
+            "matchUrl": "https://cakhiazcf.tv/truc-tiep/newcastle-united-vs-sunderland-luc-2100-ngay-06-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T12:30:24.728Z",
+            "slotsDone": {
+              "t90": true
+            },
+            "confidence": 100
+          },
+          "xoilac": {
+            "matchUrl": "https://xoilacvcb.tv/truc-tiep/newcastle-united-vs-sunderland-luc-2100-ngay-06-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T12:30:39.064Z",
+            "slotsDone": {
+              "t90": true
+            },
+            "confidence": 100
+          },
+          "phut": {
+            "matchUrl": "https://90phutzf.tv/truc-tiep/newcastle-united-vs-sunderland-luc-2100-ngay-06-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T12:30:54.087Z",
+            "slotsDone": {
+              "t90": true
+            },
+            "confidence": 100
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.052Z"
+      "updatedAt": "2026-12-06T13:35:43.352Z"
     },
     {
       "matchId": "lazio_atalanta_20261206",
@@ -687,7 +1009,7 @@
       "fotmobMatchId": 5749776,
       "leagueId": 55,
       "leagueName": "Serie A",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -704,14 +1026,19 @@
         }
       },
       "sourcePages": {
-        "socolive": "https://socolivezba.tv/truc-tiep/lazio-vs-atalanta-luc-2100-ngay-06-12-2026/"
+        "socolive": "https://socolivezba.tv/truc-tiep/lazio-vs-atalanta-luc-2100-ngay-06-12-2026/",
+        "cakhia": "https://cakhiazcf.tv/truc-tiep/lazio-vs-atalanta-luc-2100-ngay-06-12-2026/",
+        "xoilac": "https://xoilacvcb.tv/truc-tiep/lazio-vs-atalanta-luc-2100-ngay-06-12-2026/",
+        "phut": "https://90phutzf.tv/truc-tiep/lazio-vs-atalanta-luc-2100-ngay-06-12-2026/"
       },
       "streams": [],
-      "streamAttempts": {},
+      "streamAttempts": {
+        "t30": true
+      },
       "matchUrl": "https://socolivezba.tv/truc-tiep/lazio-vs-atalanta-luc-2100-ngay-06-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
-      "matchUrlAttempts": 0,
-      "lastMatchUrlAttemptAt": "2026-12-06T10:23:40.673Z",
+      "matchUrlAttempts": 1,
+      "lastMatchUrlAttemptAt": "2026-12-06T12:30:56.660Z",
       "matchUrlSource": "socolive",
       "streamUrl": null,
       "streamHeaders": null,
@@ -720,8 +1047,17 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "matchUrlSearch": {
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
         "slotsDone": {},
+        "sources": {}
+      },
+      "matchUrlSearch": {
+        "slotsDone": {
+          "t90": true
+        },
         "sources": {
           "socolive": {
             "matchUrl": "https://socolivezba.tv/truc-tiep/lazio-vs-atalanta-luc-2100-ngay-06-12-2026/",
@@ -732,10 +1068,43 @@
             "slotsDone": {},
             "confidence": 100,
             "manual": true
+          },
+          "cakhia": {
+            "matchUrl": "https://cakhiazcf.tv/truc-tiep/lazio-vs-atalanta-luc-2100-ngay-06-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T12:30:27.895Z",
+            "slotsDone": {
+              "t90": true
+            },
+            "confidence": 100
+          },
+          "xoilac": {
+            "matchUrl": "https://xoilacvcb.tv/truc-tiep/lazio-vs-atalanta-luc-2100-ngay-06-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T12:30:41.443Z",
+            "slotsDone": {
+              "t90": true
+            },
+            "confidence": 100
+          },
+          "phut": {
+            "matchUrl": "https://90phutzf.tv/truc-tiep/lazio-vs-atalanta-luc-2100-ngay-06-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T12:30:56.660Z",
+            "slotsDone": {
+              "t90": true
+            },
+            "confidence": 100
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.052Z"
+      "updatedAt": "2026-12-06T13:35:43.352Z"
     },
     {
       "matchId": "vizela_farense_20261206",
@@ -835,7 +1204,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-06T13:30:04.052Z",
+      "updatedAt": "2026-12-06T13:35:43.352Z",
       "manualStatus": "END"
     },
     {
@@ -915,7 +1284,7 @@
       "fotmobMatchId": 5803017,
       "leagueId": 1000006325,
       "leagueName": "Ligue 1",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -932,14 +1301,19 @@
         }
       },
       "sourcePages": {
-        "socolive": "https://socolivezba.tv/truc-tiep/troyes-vs-lyon-luc-2100-ngay-06-12-2026/"
+        "socolive": "https://socolivezba.tv/truc-tiep/troyes-vs-lyon-luc-2100-ngay-06-12-2026/",
+        "cakhia": "https://cakhiazcf.tv/truc-tiep/troyes-vs-lyon-luc-2100-ngay-06-12-2026/",
+        "xoilac": "https://xoilacvcb.tv/truc-tiep/troyes-vs-lyon-luc-2100-ngay-06-12-2026/",
+        "phut": "https://90phutzf.tv/truc-tiep/troyes-vs-lyon-luc-2100-ngay-06-12-2026/"
       },
       "streams": [],
-      "streamAttempts": {},
+      "streamAttempts": {
+        "t30": true
+      },
       "matchUrl": "https://socolivezba.tv/truc-tiep/troyes-vs-lyon-luc-2100-ngay-06-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
-      "matchUrlAttempts": 0,
-      "lastMatchUrlAttemptAt": "2026-12-06T10:24:47.623Z",
+      "matchUrlAttempts": 1,
+      "lastMatchUrlAttemptAt": "2026-12-06T12:31:02.086Z",
       "matchUrlSource": "socolive",
       "streamUrl": null,
       "streamHeaders": null,
@@ -948,8 +1322,17 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "matchUrlSearch": {
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
         "slotsDone": {},
+        "sources": {}
+      },
+      "matchUrlSearch": {
+        "slotsDone": {
+          "t90": true
+        },
         "sources": {
           "socolive": {
             "matchUrl": "https://socolivezba.tv/truc-tiep/troyes-vs-lyon-luc-2100-ngay-06-12-2026/",
@@ -960,10 +1343,43 @@
             "slotsDone": {},
             "confidence": 100,
             "manual": true
+          },
+          "cakhia": {
+            "matchUrl": "https://cakhiazcf.tv/truc-tiep/troyes-vs-lyon-luc-2100-ngay-06-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T12:30:33.733Z",
+            "slotsDone": {
+              "t90": true
+            },
+            "confidence": 100
+          },
+          "xoilac": {
+            "matchUrl": "https://xoilacvcb.tv/truc-tiep/troyes-vs-lyon-luc-2100-ngay-06-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T12:30:46.314Z",
+            "slotsDone": {
+              "t90": true
+            },
+            "confidence": 100
+          },
+          "phut": {
+            "matchUrl": "https://90phutzf.tv/truc-tiep/troyes-vs-lyon-luc-2100-ngay-06-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T12:31:02.086Z",
+            "slotsDone": {
+              "t90": true
+            },
+            "confidence": 100
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.052Z"
+      "updatedAt": "2026-12-06T13:35:43.357Z"
     },
     {
       "matchId": "schalke_04_borussia_dortmund_20261206",
@@ -1042,7 +1458,7 @@
       "fotmobMatchId": 5881249,
       "leagueId": 1000005083,
       "leagueName": "Bundesliga",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -1059,14 +1475,17 @@
         }
       },
       "sourcePages": {
-        "socolive": "https://socolivezba.tv/truc-tiep/schalke-04-vs-dortmund-luc-2130-ngay-06-12-2026/"
+        "socolive": "https://socolivezba.tv/truc-tiep/schalke-04-vs-dortmund-luc-2130-ngay-06-12-2026/",
+        "cakhia": "https://cakhiazcf.tv/truc-tiep/schalke-04-vs-dortmund-luc-2130-ngay-06-12-2026/",
+        "xoilac": "https://xoilacvcb.tv/truc-tiep/schalke-04-vs-dortmund-luc-2130-ngay-06-12-2026/",
+        "phut": "https://90phutzf.tv/truc-tiep/schalke-04-vs-dortmund-luc-2130-ngay-06-12-2026/"
       },
       "streams": [],
       "streamAttempts": {},
       "matchUrl": "https://socolivezba.tv/truc-tiep/schalke-04-vs-dortmund-luc-2130-ngay-06-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
-      "matchUrlAttempts": 0,
-      "lastMatchUrlAttemptAt": "2026-12-06T10:25:13.322Z",
+      "matchUrlAttempts": 1,
+      "lastMatchUrlAttemptAt": "2026-12-06T13:00:24.218Z",
       "matchUrlSource": "socolive",
       "streamUrl": null,
       "streamHeaders": null,
@@ -1075,8 +1494,17 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "matchUrlSearch": {
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
         "slotsDone": {},
+        "sources": {}
+      },
+      "matchUrlSearch": {
+        "slotsDone": {
+          "t90": true
+        },
         "sources": {
           "socolive": {
             "matchUrl": "https://socolivezba.tv/truc-tiep/schalke-04-vs-dortmund-luc-2130-ngay-06-12-2026/",
@@ -1087,10 +1515,43 @@
             "slotsDone": {},
             "confidence": 100,
             "manual": true
+          },
+          "cakhia": {
+            "matchUrl": "https://cakhiazcf.tv/truc-tiep/schalke-04-vs-dortmund-luc-2130-ngay-06-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T13:00:12.008Z",
+            "slotsDone": {
+              "t90": true
+            },
+            "confidence": 100
+          },
+          "xoilac": {
+            "matchUrl": "https://xoilacvcb.tv/truc-tiep/schalke-04-vs-dortmund-luc-2130-ngay-06-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T13:00:17.582Z",
+            "slotsDone": {
+              "t90": true
+            },
+            "confidence": 100
+          },
+          "phut": {
+            "matchUrl": "https://90phutzf.tv/truc-tiep/schalke-04-vs-dortmund-luc-2130-ngay-06-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T13:00:24.218Z",
+            "slotsDone": {
+              "t90": true
+            },
+            "confidence": 100
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.052Z"
+      "updatedAt": "2026-12-06T13:35:43.357Z"
     },
     {
       "matchId": "athletic_bilbao_real_madrid_20261206",
@@ -1169,7 +1630,7 @@
       "fotmobMatchId": 5868152,
       "leagueId": 87,
       "leagueName": "La Liga",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -1202,6 +1663,13 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
       "matchUrlSearch": {
         "slotsDone": {},
         "sources": {
@@ -1217,7 +1685,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.052Z"
+      "updatedAt": "2026-12-06T13:35:43.357Z"
     },
     {
       "matchId": "estrela_da_amadora_gil_vicente_20261206",
@@ -1296,7 +1764,7 @@
       "fotmobMatchId": 5887691,
       "leagueId": 61,
       "leagueName": "Liga Portugal (PRO D1)",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -1329,6 +1797,13 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
       "matchUrlSearch": {
         "slotsDone": {},
         "sources": {
@@ -1344,7 +1819,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.052Z"
+      "updatedAt": "2026-12-06T13:35:43.358Z"
     },
     {
       "matchId": "rio_ave_casa_pia_ac_20261206",
@@ -1423,7 +1898,7 @@
       "fotmobMatchId": 5887696,
       "leagueId": 61,
       "leagueName": "Liga Portugal (PRO D1)",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -1456,6 +1931,13 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
       "matchUrlSearch": {
         "slotsDone": {},
         "sources": {
@@ -1471,7 +1953,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.052Z"
+      "updatedAt": "2026-12-06T13:35:43.361Z"
     },
     {
       "matchId": "rennes_brest_20261206",
@@ -1550,7 +2032,7 @@
       "fotmobMatchId": 5803014,
       "leagueId": 1000006325,
       "leagueName": "Ligue 1",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -1583,6 +2065,13 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
       "matchUrlSearch": {
         "slotsDone": {},
         "sources": {
@@ -1598,7 +2087,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.053Z"
+      "updatedAt": "2026-12-06T13:35:43.361Z"
     },
     {
       "matchId": "tottenham_hotspur_arsenal_20261206",
@@ -1677,7 +2166,7 @@
       "fotmobMatchId": 5795554,
       "leagueId": 47,
       "leagueName": "English Premier League (EPL)",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -1710,6 +2199,13 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
       "matchUrlSearch": {
         "slotsDone": {},
         "sources": {
@@ -1725,7 +2221,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.053Z"
+      "updatedAt": "2026-12-06T13:35:43.361Z"
     },
     {
       "matchId": "elversberg_vfb_stuttgart_20261206",
@@ -1753,7 +2249,7 @@
       "fotmobMatchId": 5881246,
       "leagueId": 1000005083,
       "leagueName": "Bundesliga",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -1786,6 +2282,13 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
       "matchUrlSearch": {
         "slotsDone": {},
         "sources": {
@@ -1801,7 +2304,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.053Z"
+      "updatedAt": "2026-12-06T13:35:43.366Z"
     },
     {
       "matchId": "juventus_udinese_20261206",
@@ -1880,7 +2383,7 @@
       "fotmobMatchId": 5749775,
       "leagueId": 55,
       "leagueName": "Serie A",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -1913,6 +2416,13 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
       "matchUrlSearch": {
         "slotsDone": {},
         "sources": {
@@ -1928,7 +2438,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.053Z"
+      "updatedAt": "2026-12-06T13:35:43.366Z"
     },
     {
       "matchId": "getafe_valencia_20261207",
@@ -2007,7 +2517,7 @@
       "fotmobMatchId": 5868155,
       "leagueId": 87,
       "leagueName": "La Liga",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -2038,7 +2548,18 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-06T13:30:04.053Z"
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
+      "matchUrlSearch": {
+        "slotsDone": {},
+        "sources": {}
+      },
+      "updatedAt": "2026-12-06T13:35:43.366Z"
     },
     {
       "matchId": "estoril_vitoria_de_guimaraes_20261207",
@@ -2117,7 +2638,7 @@
       "fotmobMatchId": 5887693,
       "leagueId": 61,
       "leagueName": "Liga Portugal (PRO D1)",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -2150,6 +2671,13 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
       "matchUrlSearch": {
         "slotsDone": {},
         "sources": {
@@ -2165,7 +2693,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.053Z"
+      "updatedAt": "2026-12-06T13:35:43.370Z"
     },
     {
       "matchId": "benfica_b_lusitania_lourosa_20261207",
@@ -2214,7 +2742,7 @@
       "fotmobMatchId": 5888126,
       "leagueId": 185,
       "leagueName": "Liga Portugal (PRO D1)",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -2247,6 +2775,13 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
       "matchUrlSearch": {
         "slotsDone": {},
         "sources": {
@@ -2262,7 +2797,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.053Z"
+      "updatedAt": "2026-12-06T13:35:43.370Z"
     },
     {
       "matchId": "torreense_sporting_cp_b_20261207",
@@ -2331,7 +2866,7 @@
       "fotmobMatchId": 5888132,
       "leagueId": 185,
       "leagueName": "Liga Portugal (PRO D1)",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -2364,6 +2899,13 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
       "matchUrlSearch": {
         "slotsDone": {},
         "sources": {
@@ -2379,7 +2921,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.054Z"
+      "updatedAt": "2026-12-06T13:35:43.370Z"
     },
     {
       "matchId": "ac_milan_parma_20261207",
@@ -2458,7 +3000,7 @@
       "fotmobMatchId": 5749770,
       "leagueId": 55,
       "leagueName": "Serie A",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -2491,6 +3033,13 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
       "matchUrlSearch": {
         "slotsDone": {},
         "sources": {
@@ -2506,7 +3055,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.054Z"
+      "updatedAt": "2026-12-06T13:35:43.371Z"
     },
     {
       "matchId": "olympique_marseille_nice_20261207",
@@ -2585,7 +3134,7 @@
       "fotmobMatchId": 5803011,
       "leagueId": 1000006325,
       "leagueName": "Ligue 1",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -2618,6 +3167,13 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
       "matchUrlSearch": {
         "slotsDone": {},
         "sources": {
@@ -2633,7 +3189,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.054Z"
+      "updatedAt": "2026-12-06T13:35:43.371Z"
     },
     {
       "matchId": "atletico_madrid_real_betis_20261207",
@@ -2712,7 +3268,7 @@
       "fotmobMatchId": 5868153,
       "leagueId": 87,
       "leagueName": "La Liga",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -2745,6 +3301,13 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
       "matchUrlSearch": {
         "slotsDone": {},
         "sources": {
@@ -2760,7 +3323,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.054Z"
+      "updatedAt": "2026-12-06T13:35:43.371Z"
     },
     {
       "matchId": "famalicao_academico_viseu_20261207",
@@ -2839,7 +3402,7 @@
       "fotmobMatchId": 5887694,
       "leagueId": 61,
       "leagueName": "Liga Portugal (PRO D1)",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -2872,6 +3435,13 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
       "matchUrlSearch": {
         "slotsDone": {},
         "sources": {
@@ -2887,7 +3457,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T13:30:04.054Z"
+      "updatedAt": "2026-12-06T13:35:43.371Z"
     }
   ],
   "meta": {
