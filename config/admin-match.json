@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T02:59:05.911+06:30",
+  "generatedAt": "2026-12-07T03:02:26.192+06:30",
   "timezone": "Asia/Yangon",
   "matchCount": 10,
   "matches": [
@@ -81,7 +81,7 @@
       "fotmobMatchId": 5749770,
       "leagueId": 55,
       "leagueName": "Serie A",
-      "source": "cakhia",
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -98,7 +98,10 @@
         }
       },
       "sourcePages": {
-        "socolive": "https://socolivezba.tv/truc-tiep/ac-milan-u20-vs-genoa-y-luc-1700-ngay-06-12-2026/"
+        "socolive": "https://socolivezba.tv/truc-tiep/ac-milan-u20-vs-genoa-y-luc-1700-ngay-06-12-2026/",
+        "cakhia": "https://cakhiazcf.tv/truc-tiep/ac-milan-vs-parma-luc-0245-ngay-07-12-2026/",
+        "xoilac": "https://xoilac365xt.cc/truc-tiep/ac-milan-vs-parma-luc-0245-ngay-07-12-2026/",
+        "phut": "https://90phutzg.tv/truc-tiep/ac-milan-vs-parma-luc-0245-ngay-07-12-2026/"
       },
       "streams": [
         {
@@ -161,11 +164,20 @@
           "checkedAt": null
         }
       ],
-      "streamAttempts": {},
+      "streamAttempts": {
+        "t30": true,
+        "t20": true,
+        "t15": true,
+        "t10": true,
+        "t5": true,
+        "t0": true,
+        "tP5": true,
+        "tP10": true
+      },
       "matchUrl": "https://socolivezba.tv/truc-tiep/ac-milan-u20-vs-genoa-y-luc-1700-ngay-06-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
-      "matchUrlAttempts": 0,
-      "lastMatchUrlAttemptAt": "2026-12-06T10:32:34.998Z",
+      "matchUrlAttempts": 1,
+      "lastMatchUrlAttemptAt": "2026-12-06T19:30:28.474Z",
       "matchUrlSource": "socolive",
       "streamUrl": "https://live3979.zundrixmediapipeline.com/live/channel5.m3u8",
       "streamHeaders": {
@@ -175,13 +187,78 @@
         "Cookie": "_ga=GA1.1.132496374.1796584516; _ga_XXF09PYBD2=GS2.1.s1796584516$o1$g1$t1796584530$j46$l0$h0"
       },
       "streamStatus": "AVAILABLE",
-      "attempts": 0,
-      "validationStatus": null,
-      "validationReason": null,
-      "lastAttemptAt": null,
-      "updatedAt": "2026-12-06T20:29:05.896Z",
-      "matchUrlSearch": {
+      "attempts": 2,
+      "validationStatus": "VALIDATING",
+      "validationReason": "NOT_FOUND",
+      "lastAttemptAt": "2026-12-06T19:58:22.702Z",
+      "streamSearch": {
+        "started": true,
+        "stopped": true,
+        "stopTime": "2026-12-07T03:02:14.667+06:30",
         "slotsDone": {},
+        "sources": {
+          "cakhia": {
+            "status": "SEARCHING",
+            "attempts": 2,
+            "postKickoffAttempts": 0,
+            "lastError": "NOT_FOUND",
+            "lastAttemptAt": "2026-12-06T19:37:34.782Z",
+            "updatedAt": "2026-12-06T19:37:34.782Z",
+            "slotsDone": {
+              "t20": true,
+              "t10": true
+            },
+            "extractionMethod": null,
+            "extractPassComplete": false
+          },
+          "xoilac": {
+            "status": "SEARCHING",
+            "attempts": 2,
+            "postKickoffAttempts": 0,
+            "lastError": "NOT_FOUND",
+            "lastAttemptAt": "2026-12-06T19:38:38.153Z",
+            "updatedAt": "2026-12-06T19:38:38.153Z",
+            "slotsDone": {
+              "t20": true,
+              "t10": true
+            },
+            "extractionMethod": null,
+            "extractPassComplete": false
+          },
+          "phut": {
+            "status": "SEARCHING",
+            "attempts": 2,
+            "postKickoffAttempts": 0,
+            "lastError": "NOT_FOUND",
+            "lastAttemptAt": "2026-12-06T19:40:24.391Z",
+            "updatedAt": "2026-12-06T19:40:24.391Z",
+            "slotsDone": {
+              "t20": true,
+              "t10": true
+            },
+            "extractionMethod": null,
+            "extractPassComplete": false
+          },
+          "socolive": {
+            "status": "SEARCHING",
+            "attempts": 2,
+            "postKickoffAttempts": 0,
+            "lastError": "NOT_FOUND",
+            "lastAttemptAt": "2026-12-06T19:58:22.702Z",
+            "updatedAt": "2026-12-06T19:58:22.702Z",
+            "slotsDone": {
+              "t20": true,
+              "t10": true
+            },
+            "extractionMethod": null,
+            "extractPassComplete": false
+          }
+        }
+      },
+      "matchUrlSearch": {
+        "slotsDone": {
+          "t30": true
+        },
         "sources": {
           "socolive": {
             "matchUrl": "https://socolivezba.tv/truc-tiep/ac-milan-u20-vs-genoa-y-luc-1700-ngay-06-12-2026/",
@@ -192,9 +269,43 @@
             "slotsDone": {},
             "confidence": 100,
             "manual": true
+          },
+          "cakhia": {
+            "matchUrl": "https://cakhiazcf.tv/truc-tiep/ac-milan-vs-parma-luc-0245-ngay-07-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T19:30:07.074Z",
+            "slotsDone": {
+              "t30": true
+            },
+            "confidence": 100
+          },
+          "xoilac": {
+            "matchUrl": "https://xoilac365xt.cc/truc-tiep/ac-milan-vs-parma-luc-0245-ngay-07-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T19:30:18.355Z",
+            "slotsDone": {
+              "t30": true
+            },
+            "confidence": 100
+          },
+          "phut": {
+            "matchUrl": "https://90phutzg.tv/truc-tiep/ac-milan-vs-parma-luc-0245-ngay-07-12-2026/",
+            "status": "MATCH_URL_CONFIRMED",
+            "attempts": 1,
+            "liveAttempts": 0,
+            "lastAttemptAt": "2026-12-06T19:30:28.474Z",
+            "slotsDone": {
+              "t30": true
+            },
+            "confidence": 100
           }
         }
-      }
+      },
+      "updatedAt": "2026-12-06T20:32:25.536Z"
     },
     {
       "matchId": "olympique_marseille_nice_20261207",
@@ -273,7 +384,7 @@
       "fotmobMatchId": 5803011,
       "leagueId": 1000006325,
       "leagueName": "Ligue 1",
-      "source": "cakhia",
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -337,7 +448,16 @@
           "checkedAt": null
         }
       ],
-      "streamAttempts": {},
+      "streamAttempts": {
+        "t30": true,
+        "t20": true,
+        "t15": true,
+        "t10": true,
+        "t5": true,
+        "t0": true,
+        "tP5": true,
+        "tP10": true
+      },
       "matchUrl": "https://socolivezba.tv/truc-tiep/marseille-vs-ogc-nice-luc-0245-ngay-07-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
       "matchUrlAttempts": 1,
@@ -351,11 +471,74 @@
         "Cookie": "_ga=GA1.1.132496374.1796584516; _ga_XXF09PYBD2=GS2.1.s1796584516$o1$g1$t1796584636$j48$l0$h0"
       },
       "streamStatus": "AVAILABLE",
-      "attempts": 0,
-      "validationStatus": null,
-      "validationReason": null,
-      "lastAttemptAt": null,
-      "updatedAt": "2026-12-06T20:29:05.897Z",
+      "attempts": 2,
+      "validationStatus": "VALIDATING",
+      "validationReason": "NOT_FOUND",
+      "lastAttemptAt": "2026-12-06T20:10:31.233Z",
+      "streamSearch": {
+        "started": true,
+        "stopped": true,
+        "stopTime": "2026-12-07T03:02:14.810+06:30",
+        "slotsDone": {},
+        "sources": {
+          "cakhia": {
+            "status": "SEARCHING",
+            "attempts": 2,
+            "postKickoffAttempts": 0,
+            "lastError": "NOT_FOUND",
+            "lastAttemptAt": "2026-12-06T20:04:41.513Z",
+            "updatedAt": "2026-12-06T20:04:41.513Z",
+            "slotsDone": {
+              "t20": true,
+              "t10": true
+            },
+            "extractionMethod": null,
+            "extractPassComplete": false
+          },
+          "xoilac": {
+            "status": "SEARCHING",
+            "attempts": 2,
+            "postKickoffAttempts": 0,
+            "lastError": "NOT_FOUND",
+            "lastAttemptAt": "2026-12-06T20:06:12.885Z",
+            "updatedAt": "2026-12-06T20:06:12.885Z",
+            "slotsDone": {
+              "t20": true,
+              "t10": true
+            },
+            "extractionMethod": null,
+            "extractPassComplete": false
+          },
+          "phut": {
+            "status": "SEARCHING",
+            "attempts": 2,
+            "postKickoffAttempts": 0,
+            "lastError": "NOT_FOUND",
+            "lastAttemptAt": "2026-12-06T20:06:36.201Z",
+            "updatedAt": "2026-12-06T20:06:36.201Z",
+            "slotsDone": {
+              "t20": true,
+              "t10": true
+            },
+            "extractionMethod": null,
+            "extractPassComplete": false
+          },
+          "socolive": {
+            "status": "SEARCHING",
+            "attempts": 2,
+            "postKickoffAttempts": 0,
+            "lastError": "NOT_FOUND",
+            "lastAttemptAt": "2026-12-06T20:10:31.233Z",
+            "updatedAt": "2026-12-06T20:10:31.233Z",
+            "slotsDone": {
+              "t20": true,
+              "t10": true
+            },
+            "extractionMethod": null,
+            "extractPassComplete": false
+          }
+        }
+      },
       "matchUrlSearch": {
         "slotsDone": {
           "t30": true
@@ -405,7 +588,8 @@
             "confidence": 100
           }
         }
-      }
+      },
+      "updatedAt": "2026-12-06T20:32:26.010Z"
     },
     {
       "matchId": "atletico_madrid_real_betis_20261207",
@@ -589,8 +773,8 @@
       "lastAttemptAt": "2026-12-06T20:29:05.258Z",
       "streamSearch": {
         "started": true,
-        "stopped": false,
-        "stopTime": null,
+        "stopped": true,
+        "stopTime": "2026-12-07T03:02:14.830+06:30",
         "slotsDone": {
           "t30": true
         },
@@ -699,7 +883,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-06T20:29:05.897Z"
+      "updatedAt": "2026-12-06T20:32:26.011Z"
     },
     {
       "matchId": "famalicao_academico_viseu_20261207",
@@ -778,7 +962,7 @@
       "fotmobMatchId": 5887694,
       "leagueId": 61,
       "leagueName": "Liga Portugal (PRO D1)",
-      "source": "socolive",
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -818,11 +1002,18 @@
           "checkedAt": null
         }
       ],
-      "streamAttempts": {},
+      "streamAttempts": {
+        "t30": true,
+        "t20": true,
+        "t15": true,
+        "t10": true,
+        "t5": true,
+        "t0": true
+      },
       "matchUrl": "https://socolivezba.tv/truc-tiep/fc-famalicao-vs-viseu-luc-0330-ngay-07-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
       "matchUrlAttempts": 1,
-      "lastMatchUrlAttemptAt": "2026-12-06T20:06:09.104Z",
+      "lastMatchUrlAttemptAt": "2026-12-06T19:30:36.674Z",
       "matchUrlSource": "socolive",
       "streamUrl": "https://live3979.zundrixmediapipeline.com/live/channel14.m3u8",
       "streamHeaders": {
@@ -832,13 +1023,19 @@
       },
       "streamStatus": "AVAILABLE",
       "attempts": 0,
-      "validationStatus": null,
+      "validationStatus": "VALIDATING",
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-06T20:29:05.898Z",
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
       "matchUrlSearch": {
         "slotsDone": {
-          "t30": true
+          "t60": true
         },
         "sources": {
           "socolive": {
@@ -856,9 +1053,9 @@
             "status": "MATCH_URL_PENDING",
             "attempts": 1,
             "liveAttempts": 0,
-            "lastAttemptAt": "2026-12-06T20:05:48.690Z",
+            "lastAttemptAt": "2026-12-06T19:30:14.243Z",
             "slotsDone": {
-              "t30": true
+              "t60": true
             },
             "confidence": 0
           },
@@ -867,9 +1064,9 @@
             "status": "MATCH_URL_PENDING",
             "attempts": 1,
             "liveAttempts": 0,
-            "lastAttemptAt": "2026-12-06T20:06:04.803Z",
+            "lastAttemptAt": "2026-12-06T19:30:25.131Z",
             "slotsDone": {
-              "t30": true
+              "t60": true
             },
             "confidence": 0
           },
@@ -878,14 +1075,15 @@
             "status": "MATCH_URL_PENDING",
             "attempts": 1,
             "liveAttempts": 0,
-            "lastAttemptAt": "2026-12-06T20:06:09.104Z",
+            "lastAttemptAt": "2026-12-06T19:30:36.674Z",
             "slotsDone": {
-              "t30": true
+              "t60": true
             },
             "confidence": 0
           }
         }
-      }
+      },
+      "updatedAt": "2026-12-06T20:32:26.012Z"
     },
     {
       "matchId": "venezia_sassuolo_20261208",
@@ -934,7 +1132,7 @@
       "fotmobMatchId": 5749779,
       "leagueId": 55,
       "leagueName": "Serie A",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -965,7 +1163,18 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-06T20:29:05.898Z"
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
+      "matchUrlSearch": {
+        "slotsDone": {},
+        "sources": {}
+      },
+      "updatedAt": "2026-12-06T20:32:26.084Z"
     },
     {
       "matchId": "uniao_de_leiria_chaves_20261208",
@@ -1034,7 +1243,7 @@
       "fotmobMatchId": 5888127,
       "leagueId": 185,
       "leagueName": "Liga Portugal (PRO D1)",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -1065,7 +1274,18 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-06T20:29:05.898Z"
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
+      "matchUrlSearch": {
+        "slotsDone": {},
+        "sources": {}
+      },
+      "updatedAt": "2026-12-06T20:32:26.084Z"
     },
     {
       "matchId": "fiorentina_cagliari_20261208",
@@ -1144,7 +1364,7 @@
       "fotmobMatchId": 5749772,
       "leagueId": 55,
       "leagueName": "Serie A",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -1175,7 +1395,18 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-06T20:29:05.911Z"
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
+      "matchUrlSearch": {
+        "slotsDone": {},
+        "sources": {}
+      },
+      "updatedAt": "2026-12-06T20:32:26.084Z"
     },
     {
       "matchId": "sevilla_malaga_20261208",
@@ -1254,7 +1485,7 @@
       "fotmobMatchId": 5868159,
       "leagueId": 87,
       "leagueName": "La Liga",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -1285,7 +1516,18 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-06T20:29:05.911Z"
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
+      "matchUrlSearch": {
+        "slotsDone": {},
+        "sources": {}
+      },
+      "updatedAt": "2026-12-06T20:32:26.084Z"
     },
     {
       "matchId": "alverca_moreirense_20261208",
@@ -1334,7 +1576,7 @@
       "fotmobMatchId": 5887690,
       "leagueId": 61,
       "leagueName": "Liga Portugal (PRO D1)",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -1365,7 +1607,18 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-06T20:29:05.911Z"
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
+      "matchUrlSearch": {
+        "slotsDone": {},
+        "sources": {}
+      },
+      "updatedAt": "2026-12-06T20:32:26.097Z"
     },
     {
       "matchId": "amarante_fc_avs_futebol_sad_20261208",
@@ -1393,7 +1646,7 @@
       "fotmobMatchId": 5888125,
       "leagueId": 185,
       "leagueName": "Liga Portugal (PRO D1)",
-      "source": null,
+      "source": "fotmob",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -1424,7 +1677,18 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-06T20:29:05.911Z"
+      "streamSearch": {
+        "started": false,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {}
+      },
+      "matchUrlSearch": {
+        "slotsDone": {},
+        "sources": {}
+      },
+      "updatedAt": "2026-12-06T20:32:26.098Z"
     }
   ],
   "meta": {
