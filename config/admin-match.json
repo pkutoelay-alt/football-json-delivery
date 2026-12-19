@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T23:51:34.586+06:30",
+  "generatedAt": "2026-12-19T23:51:38.410+06:30",
   "timezone": "Asia/Yangon",
   "matchCount": 19,
   "matches": [
@@ -131,9 +131,7 @@
             "Origin": "https://ck.domainkqt.cc"
           },
           "active": true,
-          "checkedAt": "2026-12-19T17:21:15.465Z",
-          "validationStatus": "AVAILABLE",
-          "validationReason": null
+          "checkedAt": null
         },
         {
           "source": "phut",
@@ -174,12 +172,7 @@
           "checkedAt": null
         }
       ],
-      "streamAttempts": {
-        "t30": true,
-        "t20": true,
-        "t15": true,
-        "t10": true
-      },
+      "streamAttempts": {},
       "matchUrl": "https://cakhiazvi.tv/truc-tiep/liverpool-vs-tottenham-luc-0030-ngay-20-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
       "matchUrlAttempts": 1,
@@ -192,57 +185,11 @@
         "Origin": "https://ck.domainkqt.cc"
       },
       "streamStatus": "AVAILABLE",
-      "attempts": 1,
-      "validationStatus": "AVAILABLE",
+      "attempts": 0,
+      "validationStatus": null,
       "validationReason": null,
-      "lastAttemptAt": "2026-12-19T17:21:34.558Z",
-      "streamSearch": {
-        "started": true,
-        "stopped": false,
-        "stopTime": null,
-        "slotsDone": {},
-        "sources": {
-          "cakhia": {
-            "status": "AVAILABLE",
-            "attempts": 1,
-            "postKickoffAttempts": 0,
-            "lastError": null,
-            "lastAttemptAt": "2026-12-19T17:21:15.467Z",
-            "updatedAt": "2026-12-19T17:21:15.467Z",
-            "slotsDone": {
-              "t10": true
-            },
-            "extractionMethod": "axios",
-            "extractPassComplete": true
-          },
-          "phut": {
-            "status": "AVAILABLE",
-            "attempts": 1,
-            "postKickoffAttempts": 0,
-            "lastError": null,
-            "lastAttemptAt": "2026-12-19T17:21:23.185Z",
-            "updatedAt": "2026-12-19T17:21:23.185Z",
-            "slotsDone": {
-              "t10": true
-            },
-            "extractionMethod": "axios",
-            "extractPassComplete": true
-          },
-          "socolive": {
-            "status": "AVAILABLE",
-            "attempts": 1,
-            "postKickoffAttempts": 0,
-            "lastError": null,
-            "lastAttemptAt": "2026-12-19T17:21:34.558Z",
-            "updatedAt": "2026-12-19T17:21:34.558Z",
-            "slotsDone": {
-              "t10": true
-            },
-            "extractionMethod": "axios",
-            "extractPassComplete": true
-          }
-        }
-      },
+      "lastAttemptAt": null,
+      "updatedAt": "2026-12-19T17:21:38.407Z",
       "matchUrlSearch": {
         "slotsDone": {
           "t30": true
@@ -281,8 +228,7 @@
             "confidence": 100
           }
         }
-      },
-      "updatedAt": "2026-12-19T17:21:34.583Z"
+      }
     },
     {
       "matchId": "osasuna_villarreal_20261220",
@@ -361,7 +307,7 @@
       "fotmobMatchId": null,
       "leagueId": null,
       "leagueName": "La Liga",
-      "source": "cakhia",
+      "source": "espn",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -401,7 +347,12 @@
           "checkedAt": null
         }
       ],
-      "streamAttempts": {},
+      "streamAttempts": {
+        "t30": true,
+        "t20": true,
+        "t15": true,
+        "t10": true
+      },
       "matchUrl": "https://cakhiazvi.tv/truc-tiep/osasuna-vs-villarreal-luc-0030-ngay-20-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
       "matchUrlAttempts": 1,
@@ -414,11 +365,42 @@
         "Origin": "https://ck.domainkqt.cc"
       },
       "streamStatus": "AVAILABLE",
-      "attempts": 0,
-      "validationStatus": null,
-      "validationReason": null,
-      "lastAttemptAt": null,
-      "updatedAt": "2026-12-19T17:21:34.584Z",
+      "attempts": 1,
+      "validationStatus": "VALIDATING",
+      "validationReason": "NOT_FOUND",
+      "lastAttemptAt": "2026-12-19T17:21:38.393Z",
+      "streamSearch": {
+        "started": true,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {
+          "cakhia": {
+            "status": "SEARCHING",
+            "attempts": 1,
+            "postKickoffAttempts": 0,
+            "lastError": "NOT_FOUND",
+            "lastAttemptAt": "2026-12-19T17:21:38.393Z",
+            "updatedAt": "2026-12-19T17:21:38.393Z",
+            "slotsDone": {
+              "t10": true
+            },
+            "extractionMethod": null,
+            "extractPassComplete": false
+          },
+          "socolive": {
+            "status": "SEARCHING",
+            "attempts": 0,
+            "postKickoffAttempts": 0,
+            "lastError": null,
+            "lastAttemptAt": null,
+            "updatedAt": "2026-12-19T17:21:04.397Z",
+            "slotsDone": {},
+            "extractionMethod": null,
+            "extractPassComplete": false
+          }
+        }
+      },
       "matchUrlSearch": {
         "slotsDone": {
           "t30": true
@@ -457,7 +439,8 @@
             "confidence": 100
           }
         }
-      }
+      },
+      "updatedAt": "2026-12-19T17:21:38.407Z"
     },
     {
       "matchId": "alverca_gil_vicente_20261220",
@@ -536,7 +519,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-19T17:21:34.584Z",
+      "updatedAt": "2026-12-19T17:21:38.407Z",
       "manualStatus": "END"
     },
     {
@@ -595,7 +578,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-19T17:21:34.584Z",
+      "updatedAt": "2026-12-19T17:21:38.407Z",
       "manualStatus": "END"
     },
     {
@@ -654,7 +637,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-19T17:21:34.584Z",
+      "updatedAt": "2026-12-19T17:21:38.407Z",
       "manualStatus": "END"
     },
     {
@@ -713,7 +696,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-19T17:21:34.584Z",
+      "updatedAt": "2026-12-19T17:21:38.407Z",
       "manualStatus": "END"
     },
     {
@@ -772,7 +755,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-19T17:21:34.585Z",
+      "updatedAt": "2026-12-19T17:21:38.408Z",
       "manualStatus": "END"
     },
     {
@@ -885,7 +868,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-19T17:21:34.585Z",
+      "updatedAt": "2026-12-19T17:21:38.408Z",
       "matchUrlSearch": {
         "slotsDone": {},
         "sources": {
@@ -968,7 +951,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-19T17:21:34.585Z"
+      "updatedAt": "2026-12-19T17:21:38.408Z"
     },
     {
       "matchId": "cruz_azul_necaxa_20261220",
@@ -1077,7 +1060,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-19T17:21:34.585Z"
+      "updatedAt": "2026-12-19T17:21:38.408Z"
     },
     {
       "matchId": "arouca_casa_pia_20261220",
@@ -1186,7 +1169,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-19T17:21:34.585Z"
+      "updatedAt": "2026-12-19T17:21:38.408Z"
     },
     {
       "matchId": "tampere_united_tampereen_pallo_veikot_20261220",
@@ -1244,7 +1227,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-19T17:21:34.585Z"
+      "updatedAt": "2026-12-19T17:21:38.408Z"
     },
     {
       "matchId": "rayo_vallecano_malaga_20261220",
@@ -1353,7 +1336,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-19T17:21:34.585Z"
+      "updatedAt": "2026-12-19T17:21:38.409Z"
     },
     {
       "matchId": "brighton_and_hove_albion_ipswich_town_20261220",
@@ -1462,7 +1445,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-19T17:21:34.585Z"
+      "updatedAt": "2026-12-19T17:21:38.409Z"
     },
     {
       "matchId": "nottingham_forest_everton_20261220",
@@ -1571,7 +1554,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-19T17:21:34.585Z"
+      "updatedAt": "2026-12-19T17:21:38.409Z"
     },
     {
       "matchId": "sunderland_crystal_palace_20261220",
@@ -1680,7 +1663,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-19T17:21:34.585Z"
+      "updatedAt": "2026-12-19T17:21:38.409Z"
     },
     {
       "matchId": "celta_vigo_atletico_madrid_20261220",
@@ -1789,7 +1772,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-19T17:21:34.585Z"
+      "updatedAt": "2026-12-19T17:21:38.409Z"
     },
     {
       "matchId": "c_d_nacional_moreirense_20261220",
@@ -1898,7 +1881,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-19T17:21:34.585Z"
+      "updatedAt": "2026-12-19T17:21:38.410Z"
     },
     {
       "matchId": "arsenal_manchester_united_20261220",
@@ -2007,7 +1990,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-19T17:21:34.586Z"
+      "updatedAt": "2026-12-19T17:21:38.410Z"
     }
   ],
   "meta": {
