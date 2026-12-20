@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T23:30:46.765+06:30",
+  "generatedAt": "2026-12-20T23:30:53.203+06:30",
   "timezone": "Asia/Yangon",
   "matchCount": 8,
   "matches": [
@@ -159,7 +159,7 @@
       "validationStatus": "AVAILABLE",
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-20T17:00:46.764Z",
+      "updatedAt": "2026-12-20T17:00:53.201Z",
       "matchUrlSearch": {
         "slotsDone": {},
         "sources": {
@@ -399,7 +399,7 @@
       "validationStatus": "AVAILABLE",
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-20T17:00:46.764Z",
+      "updatedAt": "2026-12-20T17:00:53.202Z",
       "matchUrlSearch": {
         "slotsDone": {},
         "sources": {
@@ -493,13 +493,13 @@
       "fotmobMatchId": null,
       "leagueId": null,
       "leagueName": "La Liga",
-      "source": null,
+      "source": "cakhia",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
       "featured": false,
-      "hasStreams": false,
-      "streamCount": 0,
+      "hasStreams": true,
+      "streamCount": 1,
       "originalNames": {
         "espn": {
           "league": "La Liga",
@@ -513,21 +513,91 @@
         "phut": "https://90phutzbp.tv/truc-tiep/alaves-vs-elche-cf-luc-0030-ngay-21-12-2026/",
         "socolive": "https://socolivezbb.tv/truc-tiep/alaves-vs-elche-cf-luc-0030-ngay-21-12-2026/"
       },
-      "streams": [],
-      "streamAttempts": {},
+      "streams": [
+        {
+          "source": "cakhia",
+          "type": "m3u8",
+          "quality": "KEN",
+          "name": "KEN",
+          "url": "https://live1.quickscoreboardz.com/live/channel18.m3u8?wsSecret=7a5384517791d2b154c5b9daba98ab83&wsABSTime=1797829252",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://soco.domainkqt.cc/",
+            "Origin": "https://soco.domainkqt.cc"
+          },
+          "streamHeaders": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://soco.domainkqt.cc/",
+            "Origin": "https://soco.domainkqt.cc"
+          },
+          "active": true,
+          "checkedAt": "2026-12-20T17:00:53.188Z",
+          "validationStatus": "AVAILABLE",
+          "validationReason": null
+        }
+      ],
+      "streamAttempts": {
+        "t30": true
+      },
       "matchUrl": "https://socolivezcw.tv/truc-tiep/alaves-vs-elche-cf-luc-0030-ngay-21-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
       "matchUrlAttempts": 1,
       "lastMatchUrlAttemptAt": "2026-12-20T17:00:28.078Z",
       "matchUrlSource": "cakhia",
-      "streamUrl": null,
-      "streamHeaders": null,
-      "streamStatus": "SEARCHING",
-      "attempts": 0,
-      "validationStatus": "VALIDATING",
+      "streamUrl": "https://live1.quickscoreboardz.com/live/channel18.m3u8?wsSecret=7a5384517791d2b154c5b9daba98ab83&wsABSTime=1797829252",
+      "streamHeaders": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
+        "Referer": "https://soco.domainkqt.cc/",
+        "Origin": "https://soco.domainkqt.cc"
+      },
+      "streamStatus": "AVAILABLE",
+      "attempts": 1,
+      "validationStatus": "AVAILABLE",
       "validationReason": null,
-      "lastAttemptAt": null,
-      "updatedAt": "2026-12-20T17:00:46.765Z",
+      "lastAttemptAt": "2026-12-20T17:00:53.189Z",
+      "streamSearch": {
+        "started": true,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {
+          "cakhia": {
+            "status": "AVAILABLE",
+            "attempts": 1,
+            "postKickoffAttempts": 0,
+            "lastError": null,
+            "lastAttemptAt": "2026-12-20T17:00:53.189Z",
+            "updatedAt": "2026-12-20T17:00:53.189Z",
+            "slotsDone": {
+              "t30": true
+            },
+            "extractionMethod": "axios",
+            "extractPassComplete": true
+          },
+          "phut": {
+            "status": "SEARCHING",
+            "attempts": 0,
+            "postKickoffAttempts": 0,
+            "lastError": null,
+            "lastAttemptAt": null,
+            "updatedAt": "2026-12-20T17:00:43.033Z",
+            "slotsDone": {},
+            "extractionMethod": null,
+            "extractPassComplete": false
+          },
+          "socolive": {
+            "status": "SEARCHING",
+            "attempts": 0,
+            "postKickoffAttempts": 0,
+            "lastError": null,
+            "lastAttemptAt": null,
+            "updatedAt": "2026-12-20T17:00:43.033Z",
+            "slotsDone": {},
+            "extractionMethod": null,
+            "extractPassComplete": false
+          }
+        }
+      },
       "matchUrlSearch": {
         "slotsDone": {
           "t30": true
@@ -566,7 +636,8 @@
             "confidence": 100
           }
         }
-      }
+      },
+      "updatedAt": "2026-12-20T17:00:53.202Z"
     },
     {
       "matchId": "getafe_levante_20261221",
@@ -645,7 +716,7 @@
       "fotmobMatchId": null,
       "leagueId": null,
       "leagueName": "La Liga",
-      "source": "espn",
+      "source": null,
       "manual": false,
       "statusLocked": false,
       "pinned": false,
@@ -666,9 +737,7 @@
         "socolive": "https://socolivezbb.tv/truc-tiep/getafe-vs-levante-luc-0030-ngay-21-12-2026/"
       },
       "streams": [],
-      "streamAttempts": {
-        "t30": true
-      },
+      "streamAttempts": {},
       "matchUrl": "https://cakhiazcg.tv/truc-tiep/getafe-vs-levante-luc-0030-ngay-21-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
       "matchUrlAttempts": 1,
@@ -681,47 +750,7 @@
       "validationStatus": "VALIDATING",
       "validationReason": null,
       "lastAttemptAt": null,
-      "streamSearch": {
-        "started": true,
-        "stopped": false,
-        "stopTime": null,
-        "slotsDone": {},
-        "sources": {
-          "cakhia": {
-            "status": "SEARCHING",
-            "attempts": 0,
-            "postKickoffAttempts": 0,
-            "lastError": null,
-            "lastAttemptAt": null,
-            "updatedAt": "2026-12-20T17:00:43.034Z",
-            "slotsDone": {},
-            "extractionMethod": null,
-            "extractPassComplete": false
-          },
-          "phut": {
-            "status": "SEARCHING",
-            "attempts": 0,
-            "postKickoffAttempts": 0,
-            "lastError": null,
-            "lastAttemptAt": null,
-            "updatedAt": "2026-12-20T17:00:43.035Z",
-            "slotsDone": {},
-            "extractionMethod": null,
-            "extractPassComplete": false
-          },
-          "socolive": {
-            "status": "SEARCHING",
-            "attempts": 0,
-            "postKickoffAttempts": 0,
-            "lastError": null,
-            "lastAttemptAt": null,
-            "updatedAt": "2026-12-20T17:00:43.035Z",
-            "slotsDone": {},
-            "extractionMethod": null,
-            "extractPassComplete": false
-          }
-        }
-      },
+      "updatedAt": "2026-12-20T17:00:53.203Z",
       "matchUrlSearch": {
         "slotsDone": {
           "t30": true
@@ -760,8 +789,7 @@
             "confidence": 100
           }
         }
-      },
-      "updatedAt": "2026-12-20T17:00:46.765Z"
+      }
     },
     {
       "matchId": "estrela_maritimo_20261221",
@@ -842,7 +870,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-20T17:00:46.765Z",
+      "updatedAt": "2026-12-20T17:00:53.203Z",
       "matchUrlSearch": {
         "slotsDone": {
           "t60": true
@@ -992,7 +1020,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-20T17:00:46.765Z",
+      "updatedAt": "2026-12-20T17:00:53.203Z",
       "matchUrlSearch": {
         "slotsDone": {},
         "sources": {
@@ -1065,7 +1093,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-20T17:00:46.765Z",
+      "updatedAt": "2026-12-20T17:00:53.203Z",
       "manualStatus": "END"
     },
     {
@@ -1175,7 +1203,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-20T17:00:46.765Z",
+      "updatedAt": "2026-12-20T17:00:53.203Z",
       "manualStatus": "END"
     }
   ],
