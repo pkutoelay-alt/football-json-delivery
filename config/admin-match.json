@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T20:02:08.375+06:30",
+  "generatedAt": "2026-12-20T20:02:13.357+06:30",
   "timezone": "Asia/Yangon",
   "matchCount": 13,
   "matches": [
@@ -161,7 +161,7 @@
       "validationStatus": "AVAILABLE",
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-20T13:32:08.373Z",
+      "updatedAt": "2026-12-20T13:32:13.355Z",
       "matchUrlSearch": {
         "slotsDone": {
           "t90": true
@@ -338,7 +338,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-20T13:32:08.373Z",
+      "updatedAt": "2026-12-20T13:32:13.355Z",
       "matchUrlSearch": {
         "slotsDone": {
           "t30": true
@@ -494,14 +494,10 @@
             "Origin": "https://soco.domainkqt.cc"
           },
           "active": true,
-          "checkedAt": "2026-12-20T13:31:53.482Z",
-          "validationStatus": "AVAILABLE",
-          "validationReason": null
+          "checkedAt": null
         }
       ],
-      "streamAttempts": {
-        "t30": true
-      },
+      "streamAttempts": {},
       "matchUrl": "https://socolivezcw.tv/truc-tiep/nottingham-forest-vs-everton-luc-2100-ngay-20-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
       "matchUrlAttempts": 1,
@@ -514,57 +510,11 @@
         "Origin": "https://soco.domainkqt.cc"
       },
       "streamStatus": "AVAILABLE",
-      "attempts": 1,
-      "validationStatus": "AVAILABLE",
+      "attempts": 0,
+      "validationStatus": null,
       "validationReason": null,
-      "lastAttemptAt": "2026-12-20T13:32:08.350Z",
-      "streamSearch": {
-        "started": true,
-        "stopped": false,
-        "stopTime": null,
-        "slotsDone": {},
-        "sources": {
-          "cakhia": {
-            "status": "AVAILABLE",
-            "attempts": 1,
-            "postKickoffAttempts": 0,
-            "lastError": null,
-            "lastAttemptAt": "2026-12-20T13:31:53.483Z",
-            "updatedAt": "2026-12-20T13:31:53.483Z",
-            "slotsDone": {
-              "t30": true
-            },
-            "extractionMethod": "axios",
-            "extractPassComplete": true
-          },
-          "phut": {
-            "status": "SEARCHING",
-            "attempts": 1,
-            "postKickoffAttempts": 0,
-            "lastError": "NOT_FOUND",
-            "lastAttemptAt": "2026-12-20T13:32:02.059Z",
-            "updatedAt": "2026-12-20T13:32:02.059Z",
-            "slotsDone": {
-              "t30": true
-            },
-            "extractionMethod": null,
-            "extractPassComplete": false
-          },
-          "socolive": {
-            "status": "SEARCHING",
-            "attempts": 1,
-            "postKickoffAttempts": 0,
-            "lastError": "NOT_FOUND",
-            "lastAttemptAt": "2026-12-20T13:32:08.350Z",
-            "updatedAt": "2026-12-20T13:32:08.350Z",
-            "slotsDone": {
-              "t30": true
-            },
-            "extractionMethod": null,
-            "extractPassComplete": false
-          }
-        }
-      },
+      "lastAttemptAt": null,
+      "updatedAt": "2026-12-20T13:32:13.356Z",
       "matchUrlSearch": {
         "slotsDone": {
           "t30": true
@@ -603,8 +553,7 @@
             "confidence": 100
           }
         }
-      },
-      "updatedAt": "2026-12-20T13:32:08.373Z"
+      }
     },
     {
       "matchId": "sunderland_crystal_palace_20261220",
@@ -683,13 +632,13 @@
       "fotmobMatchId": null,
       "leagueId": null,
       "leagueName": "English Premier League (EPL)",
-      "source": null,
+      "source": "cakhia",
       "manual": false,
       "statusLocked": false,
       "pinned": false,
       "featured": false,
-      "hasStreams": false,
-      "streamCount": 0,
+      "hasStreams": true,
+      "streamCount": 1,
       "originalNames": {
         "espn": {
           "league": "English Premier League",
@@ -703,21 +652,91 @@
         "phut": "https://90phutzbp.tv/truc-tiep/sunderland-vs-crystal-palace-luc-2100-ngay-20-12-2026/",
         "socolive": "https://socolivezcy.tv/truc-tiep/sunderland-vs-crystal-palace-luc-2100-ngay-20-12-2026/"
       },
-      "streams": [],
-      "streamAttempts": {},
+      "streams": [
+        {
+          "source": "cakhia",
+          "type": "m3u8",
+          "quality": "NICK",
+          "name": "NICK",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel5.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://soco.domainkqt.cc/",
+            "Origin": "https://soco.domainkqt.cc"
+          },
+          "streamHeaders": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://soco.domainkqt.cc/",
+            "Origin": "https://soco.domainkqt.cc"
+          },
+          "active": true,
+          "checkedAt": "2026-12-20T13:32:13.342Z",
+          "validationStatus": "AVAILABLE",
+          "validationReason": null
+        }
+      ],
+      "streamAttempts": {
+        "t30": true
+      },
       "matchUrl": "https://socolivezcw.tv/truc-tiep/sunderland-vs-crystal-palace-luc-2100-ngay-20-12-2026/",
       "matchUrlStatus": "MATCH_URL_CONFIRMED",
       "matchUrlAttempts": 1,
       "lastMatchUrlAttemptAt": "2026-12-20T13:30:53.452Z",
       "matchUrlSource": "cakhia",
-      "streamUrl": null,
-      "streamHeaders": null,
-      "streamStatus": "SEARCHING",
-      "attempts": 0,
-      "validationStatus": "VALIDATING",
+      "streamUrl": "https://live3979.zundrixmediapipeline.com/live/channel5.m3u8",
+      "streamHeaders": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
+        "Referer": "https://soco.domainkqt.cc/",
+        "Origin": "https://soco.domainkqt.cc"
+      },
+      "streamStatus": "AVAILABLE",
+      "attempts": 1,
+      "validationStatus": "AVAILABLE",
       "validationReason": null,
-      "lastAttemptAt": null,
-      "updatedAt": "2026-12-20T13:32:08.374Z",
+      "lastAttemptAt": "2026-12-20T13:32:13.343Z",
+      "streamSearch": {
+        "started": true,
+        "stopped": false,
+        "stopTime": null,
+        "slotsDone": {},
+        "sources": {
+          "cakhia": {
+            "status": "AVAILABLE",
+            "attempts": 1,
+            "postKickoffAttempts": 0,
+            "lastError": null,
+            "lastAttemptAt": "2026-12-20T13:32:13.343Z",
+            "updatedAt": "2026-12-20T13:32:13.343Z",
+            "slotsDone": {
+              "t30": true
+            },
+            "extractionMethod": "axios",
+            "extractPassComplete": true
+          },
+          "phut": {
+            "status": "SEARCHING",
+            "attempts": 0,
+            "postKickoffAttempts": 0,
+            "lastError": null,
+            "lastAttemptAt": null,
+            "updatedAt": "2026-12-20T13:31:08.995Z",
+            "slotsDone": {},
+            "extractionMethod": null,
+            "extractPassComplete": false
+          },
+          "socolive": {
+            "status": "SEARCHING",
+            "attempts": 0,
+            "postKickoffAttempts": 0,
+            "lastError": null,
+            "lastAttemptAt": null,
+            "updatedAt": "2026-12-20T13:31:08.995Z",
+            "slotsDone": {},
+            "extractionMethod": null,
+            "extractPassComplete": false
+          }
+        }
+      },
       "matchUrlSearch": {
         "slotsDone": {
           "t30": true
@@ -756,7 +775,8 @@
             "confidence": 100
           }
         }
-      }
+      },
+      "updatedAt": "2026-12-20T13:32:13.356Z"
     },
     {
       "matchId": "celta_vigo_atletico_madrid_20261220",
@@ -867,7 +887,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-20T13:32:08.374Z",
+      "updatedAt": "2026-12-20T13:32:13.356Z",
       "matchUrlSearch": {
         "slotsDone": {},
         "sources": {
@@ -991,7 +1011,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-20T13:32:08.374Z",
+      "updatedAt": "2026-12-20T13:32:13.356Z",
       "manualStatus": "END"
     },
     {
@@ -1103,7 +1123,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-20T13:32:08.374Z",
+      "updatedAt": "2026-12-20T13:32:13.357Z",
       "matchUrlSearch": {
         "slotsDone": {},
         "sources": {
@@ -1227,7 +1247,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-20T13:32:08.374Z"
+      "updatedAt": "2026-12-20T13:32:13.357Z"
     },
     {
       "matchId": "getafe_levante_20261221",
@@ -1336,7 +1356,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-20T13:32:08.374Z"
+      "updatedAt": "2026-12-20T13:32:13.357Z"
     },
     {
       "matchId": "estrela_maritimo_20261221",
@@ -1415,7 +1435,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-20T13:32:08.375Z"
+      "updatedAt": "2026-12-20T13:32:13.357Z"
     },
     {
       "matchId": "deportivo_real_madrid_20261221",
@@ -1524,7 +1544,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-20T13:32:08.375Z"
+      "updatedAt": "2026-12-20T13:32:13.357Z"
     },
     {
       "matchId": "brasiliense_anapolis_20261221",
@@ -1582,7 +1602,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-20T13:32:08.375Z"
+      "updatedAt": "2026-12-20T13:32:13.357Z"
     },
     {
       "matchId": "santa_clara_vitoria_de_guimaraes_20261221",
@@ -1691,7 +1711,7 @@
       "validationStatus": null,
       "validationReason": null,
       "lastAttemptAt": null,
-      "updatedAt": "2026-12-20T13:32:08.375Z"
+      "updatedAt": "2026-12-20T13:32:13.357Z"
     }
   ],
   "meta": {
